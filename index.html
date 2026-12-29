@@ -681,8 +681,11 @@ const altOfficial=(cat,exclude,force)=>{
    priceEur:null,priceLabel:'',priceLabelEs:'',tip:'',tipEs:'',dateHint:'',dateHintEs:'',
    sourceName:b,sourceUrl:url,_reco:true};
 };
- const moreOptions=cats=>'<div class="moreopts"><h4>'+(lang=='zh'?'更多选择，点开直接查你的日期实时价：':'Más opciones, pulsa para ver precios en directo en tus fechas:')+'</h4><div class="opts">'
-   +cats.flatMap(c=>PLATFORMS[c].map(b=>{const a=altOfficial(c,null,b);return '<a href="'+escH(deepUrl(a))+'" target="_blank" rel="noopener">'+b+' ↗</a>';})).join('')+'</div></div>';
+ const moreOptions=cats=>'<div class="moreopts"><h4>'+(lang=='zh'?'更多选择，每家都有一个搜索入口，点开直接查你的日期实时价：':'Más opciones: cada web tiene su búsqueda, pulsa para ver precios en directo en tus fechas:')+'</h4><div class="cmpgrid">'
+   +cats.flatMap(c=>PLATFORMS[c].map(b=>{const a=altOfficial(c,null,b),href=escH(deepUrl(a));
+     return '<article class="cmpitem"><h3>'+b+'</h3><div class="place">'+escH(a.place)+'</div>'
+       +'<div class="reco">'+(lang=='zh'?'点开去 '+b+' 查你选的日期实时价，价格以官网为准。':'Abre '+b+' para ver el precio en directo en tus fechas.')+'</div>'
+       +'<div class="cardfoot"><a class="price noprice pricelink" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'官网查实时价':'Precio en la web oficial')+' ↗</a><a class="btn" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'去看看':'Ver')+' ↗</a></div></article>';})).join('')+'</div></div>';
  const f=cnorm(from), t=cnorm(to);
  let items=CMP.filter(d=>d.category==cmpCat);
  items=items.filter(d=>{const hay=cnorm(d.place+' '+d.title+' '+(d.titleEs||''));
