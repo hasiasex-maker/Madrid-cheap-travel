@@ -2,5 +2,5 @@
 
 网站 / Web: https://hasiasex-maker.github.io/Madrid-cheap-travel/
 
-便宜美食、火车、机票、住宿官网价格对比，每周自动更新。
-Comida, trenes, vuelos y alojamiento baratos en España, actualizado cada semana.
+便宜美食、火车、机票、住宿官网价格对比，每日自动更新。
+Comida, trenes, vuelos y alojamiento baratos en España, actualizado cada día.
