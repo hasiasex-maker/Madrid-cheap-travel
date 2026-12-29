@@ -58,7 +58,7 @@ main section{margin-top:32px;scroll-margin-top:76px}
 .rating{color:#FF6F00;font-weight:700}
 .card p{color:#41536E;font-size:14px;line-height:1.6;margin:10px 0 0;flex:1}
 .src{color:#93A3B8;font-size:12px;margin:12px 0}
-.cardfoot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px solid #EEF2F7;padding-top:12px}
+.cardfoot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid #EEF2F7;padding-top:12px}
 .price{font-size:27px;font-weight:800;color:#D32F2F;line-height:1.1}
 .price small{display:block;font-size:12px;color:#5A6B84;font-weight:400;margin-top:3px}
 .price.noprice{font-size:14px;color:#93A3B8;font-weight:600;max-width:55%}
@@ -66,6 +66,9 @@ main section{margin-top:32px;scroll-margin-top:76px}
 a.pricelink{display:inline-block;background:#FDECEA;border:1.5px solid #F5B7B1;border-radius:10px;padding:6px 12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 a.pricelink:hover,a.pricelink:active{background:#D32F2F;color:#fff}
 a.pricelink:hover small{color:#FFE0DE}
+.btn{flex:none;background:#D32F2F;color:#fff;text-decoration:none;padding:10px 16px;border-radius:9px;font-weight:700;font-size:14px}
+.btn:hover{background:#B71C1C}
+.btn.small{padding:4px 10px;font-size:13px;border-radius:7px}
 .cmpitem .reco{background:#FFF8E1;border:1px solid #FFE082;color:#7A5A00;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.55;margin-top:10px}
 .cmpitem.recitem{border:2px solid #FFC400}
 .cmpitem .recobadge{background:#FFC400;color:#1A2B49}
@@ -151,7 +154,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="吧台站吃tapas，2欧元起，适合便宜尝鲜。" data-es="Tapas en barra desde 2 €, ideal para probar barato.">吧台站吃tapas，2欧元起，适合便宜尝鲜。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: sevillaurbana.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.google.com/maps/search/Bodeguitas%20Antonio%20Romero%20Sevilla%2C%20Antonia%20D%C3%ADaz%2019" target="_blank" rel="noopener">2 € ↗<small data-zh="每份tapa起" data-es="por tapa, desde">每份tapa起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.google.com/maps/search/Bodeguitas%20Antonio%20Romero%20Sevilla%2C%20Antonia%20D%C3%ADaz%2019" target="_blank" rel="noopener">2 € ↗<small data-zh="每份tapa起" data-es="por tapa, desde">每份tapa起</small></a><a class="btn" href="https://www.google.com/maps/search/Bodeguitas%20Antonio%20Romero%20Sevilla%2C%20Antonia%20D%C3%ADaz%2019" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid阿斯图里亚斯老店：El Asturiano" data-es="Asturiano clásico en Madrid: El Asturiano">Madrid阿斯图里亚斯老店：El Asturiano</h3>
@@ -159,7 +162,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="1984年老店，多款cachopo与fabada。" data-es="Desde 1984, con varios cachopos y fabada asturiana.">1984年老店，多款cachopo与fabada。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.elasturiano1984.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Asturiano%20Madrid%2C%20Av.%20de%20Pablo%20Neruda%2C%207" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Asturiano%20Madrid%2C%20Av.%20de%20Pablo%20Neruda%2C%207" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/El%20Asturiano%20Madrid%2C%20Av.%20de%20Pablo%20Neruda%2C%207" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid当地菜：Taberna Mariano" data-es="Cocina madrileña: Taberna Mariano">Madrid当地菜：Taberna Mariano</h3>
@@ -167,7 +170,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="近Prado，cocido与callos是招牌。" data-es="Cerca del Prado; destacan cocido y callos.">近Prado，cocido与callos是招牌。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.tabernamariano.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Taberna%20Mariano%20Madrid%2C%20C.%20de%20Lope%20de%20Vega%2C%2025" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Taberna%20Mariano%20Madrid%2C%20C.%20de%20Lope%20de%20Vega%2C%2025" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Taberna%20Mariano%20Madrid%2C%20C.%20de%20Lope%20de%20Vega%2C%2025" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="other">
 <h3 data-zh="Oviedo老城sidrería：El Gato Negro" data-es="Sidrería en el casco antiguo de Oviedo: El Gato Negro">Oviedo老城sidrería：El Gato Negro</h3>
@@ -175,7 +178,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="老城sidrería，有menú del día。" data-es="Sidrería del casco antiguo con menú del día.">老城sidrería，有menú del día。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.sidreriaelgatonegro.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Gato%20Negro%20Oviedo%2C%20Plaza%20de%20Trascorrales%2C%2017" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Gato%20Negro%20Oviedo%2C%20Plaza%20de%20Trascorrales%2C%2017" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/El%20Gato%20Negro%20Oviedo%2C%20Plaza%20de%20Trascorrales%2C%2017" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="barcelona">
 <h3 data-zh="Barcelona海鲜小馆：Bodega La Peninsular" data-es="Marisquería en Barcelona: Bodega La Peninsular">Barcelona海鲜小馆：Bodega La Peninsular</h3>
@@ -183,7 +186,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="Barceloneta海鲜小馆，试pop a la brasa。" data-es="En la Barceloneta; prueba el pop a la brasa.">Barceloneta海鲜小馆，试pop a la brasa。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.tabernaycafetin.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Bodega%20La%20Peninsular%20Barcelona%2C%20Carrer%20del%20Mar%2C%2029" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Bodega%20La%20Peninsular%20Barcelona%2C%20Carrer%20del%20Mar%2C%2029" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Bodega%20La%20Peninsular%20Barcelona%2C%20Carrer%20del%20Mar%2C%2029" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="other">
 <h3 data-zh="Oviedo阿斯图里亚斯菜：La Finca" data-es="Cocina asturiana en Oviedo: La Finca">Oviedo阿斯图里亚斯菜：La Finca</h3>
@@ -191,7 +194,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="全阿斯图里亚斯食材，fabada配苹果酒。" data-es="Producto asturiano; fabada con sidra de Asturias.">全阿斯图里亚斯食材，fabada配苹果酒。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: sidrerialafinca.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/La%20Finca%20Oviedo%2C%20Calle%20La%20Gascona%2C%204" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/La%20Finca%20Oviedo%2C%20Calle%20La%20Gascona%2C%204" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/La%20Finca%20Oviedo%2C%20Calle%20La%20Gascona%2C%204" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid天天cocido：Cruz Blanca Vallecas" data-es="Cocido diario en Madrid: Cruz Blanca Vallecas">Madrid天天cocido：Cruz Blanca Vallecas</h3>
@@ -199,7 +202,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="天天有cocido madrileño，还有callos。" data-es="Cocido madrileño cada día y callos a la madrileña.">天天有cocido madrileño，还有callos。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.cruzblancavallecas.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Cruz%20Blanca%20Vallecas%20Madrid%2C%20C.%20de%20Carlos%20Mart%C3%ADn%20%C3%81lvarez%2C%2058" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Cruz%20Blanca%20Vallecas%20Madrid%2C%20C.%20de%20Carlos%20Mart%C3%ADn%20%C3%81lvarez%2C%2058" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Cruz%20Blanca%20Vallecas%20Madrid%2C%20C.%20de%20Carlos%20Mart%C3%ADn%20%C3%81lvarez%2C%2058" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid点酒送tapa：Tapería La Pequeña Graná" data-es="Tapa gratis con bebida en Madrid: Tapería La Pequeña Graná">Madrid点酒送tapa：Tapería La Pequeña Graná</h3>
@@ -207,7 +210,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="点酒送tapa，有huevos rotos con jamón。" data-es="Tapa gratis con la bebida; prueba huevos rotos con jamón.">点酒送tapa，有huevos rotos con jamón。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.xn--lapequeagrana-okb.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Taper%C3%ADa%20La%20Peque%C3%B1a%20Gran%C3%A1%20Madrid%2C%20C.%20de%20Embajadores%2C%20124" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Taper%C3%ADa%20La%20Peque%C3%B1a%20Gran%C3%A1%20Madrid%2C%20C.%20de%20Embajadores%2C%20124" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Taper%C3%ADa%20La%20Peque%C3%B1a%20Gran%C3%A1%20Madrid%2C%20C.%20de%20Embajadores%2C%20124" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid碎蛋专卖：Los Rotos" data-es="Huevos rotos en Madrid: Los Rotos">Madrid碎蛋专卖：Los Rotos</h3>
@@ -215,7 +218,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="20多种huevos rotos，分量足较实惠。" data-es="Más de 20 huevos rotos, raciones generosas y buen precio.">20多种huevos rotos，分量足较实惠。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: los-rotos.shop · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Los%20Rotos%20Madrid%2C%20C.%20de%20las%20Huertas%2C%2074" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Los%20Rotos%20Madrid%2C%20C.%20de%20las%20Huertas%2C%2074" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Los%20Rotos%20Madrid%2C%20C.%20de%20las%20Huertas%2C%2074" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid海鲜馆：Marisquería Pirri" data-es="Marisquería en Madrid: Marisquería Pirri">Madrid海鲜馆：Marisquería Pirri</h3>
@@ -223,7 +226,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="招牌carabineros、gambas和海鲜饭。" data-es="Prueba los carabineros, las gambas y el arroz con mariscos.">招牌carabineros、gambas和海鲜饭。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.marisqueriapirri.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Marisquer%C3%ADa%20Pirri%20Madrid%2C%20C.%20Dobla%2C%208" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Marisquer%C3%ADa%20Pirri%20Madrid%2C%20C.%20Dobla%2C%208" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Marisquer%C3%ADa%20Pirri%20Madrid%2C%20C.%20Dobla%2C%208" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid阿斯图里亚斯菜：Casa de Asturias" data-es="Cocina asturiana en Madrid: Casa de Asturias">Madrid阿斯图里亚斯菜：Casa de Asturias</h3>
@@ -231,7 +234,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="大份cachopo配fabada，另有苹果酒。" data-es="Cachopo grande y fabada, con sidra asturiana.">大份cachopo配fabada，另有苹果酒。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.casadeasturias.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Casa%20de%20Asturias%20Madrid%2C%20C.%20de%20Argumosa%2C%204" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Casa%20de%20Asturias%20Madrid%2C%20C.%20de%20Argumosa%2C%204" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Casa%20de%20Asturias%20Madrid%2C%20C.%20de%20Argumosa%2C%204" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="other">
 <h3 data-zh="Gijón海鲜馆：Restaurante Marisquería El Cotarón" data-es="Marisquería en Gijón: El Cotarón">Gijón海鲜馆：Restaurante Marisquería El Cotarón</h3>
@@ -239,7 +242,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="有menú del día，招牌mariscada。" data-es="Tiene menú del día; prueba la mariscada.">有menú del día，招牌mariscada。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: elcotaron.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Cotar%C3%B3n%20Gij%C3%B3n%2C%20Camino%20del%20Cotar%C3%B3n%2C%201476" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Cotar%C3%B3n%20Gij%C3%B3n%2C%20Camino%20del%20Cotar%C3%B3n%2C%201476" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/El%20Cotar%C3%B3n%20Gij%C3%B3n%2C%20Camino%20del%20Cotar%C3%B3n%2C%201476" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="valencia">
 <h3 data-zh="Valencia平价海鲜饭：Sabor del Mar" data-es="Paella de marisco económica en Valencia: Sabor del Mar">Valencia平价海鲜饭：Sabor del Mar</h3>
@@ -247,7 +250,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="主打paella de mariscos与arroz negro。" data-es="Destacan la paella de mariscos y el arroz negro.">主打paella de mariscos与arroz negro。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.sabordelmarvalencia.webnode.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Sabor%20del%20Mar%20Valencia%2C%20Carrer%20de%20Ciscar%2C%2019" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/Sabor%20del%20Mar%20Valencia%2C%20Carrer%20de%20Ciscar%2C%2019" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/Sabor%20del%20Mar%20Valencia%2C%20Carrer%20de%20Ciscar%2C%2019" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="other">
 <h3 data-zh="Gijón坎塔布连海鲜：El Campanu" data-es="Marisco del Cantábrico en Gijón: El Campanu">Gijón坎塔布连海鲜：El Campanu</h3>
@@ -255,14 +258,14 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="坎塔布连海鲜、navajas与生蚝。" data-es="Mariscos del Cantábrico, navajas y ostras.">坎塔布连海鲜、navajas与生蚝。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.elcampanu.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Campanu%20Gij%C3%B3n%2C%20Calle%20Salustio%20Regueral%2C%209" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.google.com/maps/search/El%20Campanu%20Gij%C3%B3n%2C%20Calle%20Salustio%20Regueral%2C%209" target="_blank" rel="noopener"><span data-zh="在 Google 看餐馆" data-es="Ver en Google Maps">在 Google 看餐馆</span> ↗</a><a class="btn" href="https://www.google.com/maps/search/El%20Campanu%20Gij%C3%B3n%2C%20Calle%20Salustio%20Regueral%2C%209" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="train"><h2 data-zh="火车票" data-es="Trenes">火车票</h2><div class="grid"><article class="card cheapest" data-city="madrid">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid出发 Avlo低成本高铁" data-es="Avlo low cost desde Madrid">Madrid出发 Avlo低成本高铁</h3>
 <div class="place">Madrid → varios destinos </div>
 
 <p data-zh="14岁以下儿童固定5€，需绑定基础票" data-es="Menores de 14 años: 5 € con una tarifa Básica.">14岁以下儿童固定5€，需绑定基础票</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.renfe.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.renfe.com/es/es/viajar/prepara-tu-viaje/quiero-avlo/tarifas-y-servicios.html" target="_blank" rel="noopener">7 € ↗<small data-zh="基础票起价" data-es="tarifa Básica desde">基础票起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.renfe.com/es/es/viajar/prepara-tu-viaje/quiero-avlo/tarifas-y-servicios.html" target="_blank" rel="noopener">7 € ↗<small data-zh="基础票起价" data-es="tarifa Básica desde">基础票起价</small></a><a class="btn" href="https://www.renfe.com/es/es/viajar/prepara-tu-viaje/quiero-avlo/tarifas-y-servicios.html" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Valladolid 火车票" data-es="Tren Madrid → Valladolid">Madrid → Valladolid 火车票</h3>
@@ -270,7 +273,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="12月28日、1月3日" data-es="28 de diciembre y 3 de enero">12月28日、1月3日</div>
 <p data-zh="每天约40班，低价日期需提前查" data-es="Unos 40 trenes al día; revisa las fechas baratas.">每天约40班，低价日期需提前查</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-valladolid/" target="_blank" rel="noopener">7.89 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-valladolid/" target="_blank" rel="noopener">7.89 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-valladolid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="valencia">
 <h3 data-zh="Madrid → Valencia AVE火车票" data-es="Tren AVE Madrid → Valencia">Madrid → Valencia AVE火车票</h3>
@@ -278,7 +281,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="车程约1小时54分，优先查低价班次" data-es="Trayecto de 1 h 54 min; busca el horario barato.">车程约1小时54分，优先查低价班次</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-valencia/" target="_blank" rel="noopener">7.95 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-valencia/" target="_blank" rel="noopener">7.95 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-valencia/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Málaga AVE火车票" data-es="Tren AVE Madrid → Málaga">Madrid → Málaga AVE火车票</h3>
@@ -286,7 +289,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="车程约2小时42分，低价票先比日期" data-es="Trayecto de 2 h 42 min; compara fechas.">车程约2小时42分，低价票先比日期</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-malaga/" target="_blank" rel="noopener">10.5 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-malaga/" target="_blank" rel="noopener">10.5 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-malaga/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Alicante 火车票" data-es="Tren Madrid → Alicante">Madrid → Alicante 火车票</h3>
@@ -294,7 +297,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="可比较Renfe、OUIGO与iryo班次" data-es="Compara Renfe, OUIGO e iryo en esta ruta.">可比较Renfe、OUIGO与iryo班次</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-alicante-terminal/" target="_blank" rel="noopener">15 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-alicante-terminal/" target="_blank" rel="noopener">15 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-alicante-terminal/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Albacete 火车票" data-es="Tren Madrid → Albacete">Madrid → Albacete 火车票</h3>
@@ -302,7 +305,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="12月21日" data-es="21 de diciembre">12月21日</div>
 <p data-zh="最快约1小时30分，每天约16班" data-es="Desde 1 h 30 min, con unos 16 trenes al día.">最快约1小时30分，每天约16班</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-albacete-los-llanos/" target="_blank" rel="noopener">19 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-albacete-los-llanos/" target="_blank" rel="noopener">19 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-chamartin-clara-campoamor-albacete-los-llanos/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="sevilla">
 <h3 data-zh="Madrid → Sevilla AVE火车票" data-es="Tren AVE Madrid → Sevilla">Madrid → Sevilla AVE火车票</h3>
@@ -310,7 +313,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="车程约2小时38分，优先查低价班次" data-es="Trayecto de 2 h 38 min; busca el horario barato.">车程约2小时38分，优先查低价班次</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-sevilla/" target="_blank" rel="noopener">19.77 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-sevilla/" target="_blank" rel="noopener">19.77 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-sevilla/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="barcelona">
 <h3 data-zh="Madrid → Barcelona AVE火车票" data-es="Tren AVE Madrid → Barcelona">Madrid → Barcelona AVE火车票</h3>
@@ -318,7 +321,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="车程约3小时2分，低价票先比日期" data-es="Trayecto de 3 h 2 min; compara fechas.">车程约3小时2分，低价票先比日期</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-barcelona/" target="_blank" rel="noopener">21.73 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-barcelona/" target="_blank" rel="noopener">21.73 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-barcelona/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Camp de Tarragona 火车票" data-es="Tren Madrid → Camp de Tarragona">Madrid → Camp de Tarragona 火车票</h3>
@@ -326,14 +329,14 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="12月29日" data-es="29 de diciembre">12月29日</div>
 <p data-zh="每天约12班，低价班07:12出发" data-es="Unos 12 trenes al día; el barato sale a las 07:12.">每天约12班，低价班07:12出发</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-puerta-de-atocha-camp-de-tarragona/" target="_blank" rel="noopener">27.7 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/trenes/espana/viaje/madrid-puerta-de-atocha-camp-de-tarragona/" target="_blank" rel="noopener">27.7 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/trenes/espana/viaje/madrid-puerta-de-atocha-camp-de-tarragona/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="flight"><h2 data-zh="机票" data-es="Vuelos">机票</h2><div class="grid"><article class="card cheapest" data-city="madrid">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Toulouse 直飞特价" data-es="Vuelo directo Madrid → Toulouse">Madrid → Toulouse 直飞特价</h3>
 <div class="place">Madrid → Toulouse </div>
 <div class="meta" data-zh="1月31日（周日）" data-es="domingo, 31 de enero">1月31日（周日）</div>
 <p data-zh="直飞1小时25分，往返57€起，适合短途出行。" data-es="Directo en 1 h 25 min; ida y vuelta desde 57 €.">直飞1小时25分，往返57€起，适合短途出行。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/Madrid-to-Toulouse/airfares-MAD-TLS/" target="_blank" rel="noopener">25 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/Madrid-to-Toulouse/airfares-MAD-TLS/" target="_blank" rel="noopener">25 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/Madrid-to-Toulouse/airfares-MAD-TLS/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="barcelona">
 <h3 data-zh="Madrid → Barcelona 直飞特价" data-es="Vuelo directo Madrid → Barcelona">Madrid → Barcelona 直飞特价</h3>
@@ -341,7 +344,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="12月22日（周二）" data-es="martes, 22 de diciembre">12月22日（周二）</div>
 <p data-zh="直飞1小时20分，12月通常是预订最便宜月份。" data-es="Directo en 1 h 20 min; diciembre suele ser el mes más barato.">直飞1小时20分，12月通常是预订最便宜月份。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-barcelona/airfares-mad-bcn/" target="_blank" rel="noopener">28 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-barcelona/airfares-mad-bcn/" target="_blank" rel="noopener">28 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/madrid-to-barcelona/airfares-mad-bcn/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Berlín 直飞特价" data-es="Vuelo directo Madrid → Berlín">Madrid → Berlín 直飞特价</h3>
@@ -349,7 +352,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="12月15日（周二）" data-es="martes, 15 de diciembre">12月15日（周二）</div>
 <p data-zh="直飞3小时5分，12月通常是预订最便宜月份。" data-es="Directo en 3 h 5 min; diciembre suele ser el mes más barato.">直飞3小时5分，12月通常是预订最便宜月份。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-berlin/airfares-mad-ber/" target="_blank" rel="noopener">28 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-berlin/airfares-mad-ber/" target="_blank" rel="noopener">28 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/madrid-to-berlin/airfares-mad-ber/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Ámsterdam 转机特价" data-es="Vuelo con escala Madrid → Ámsterdam">Madrid → Ámsterdam 转机特价</h3>
@@ -357,7 +360,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="2月11日（周四）" data-es="jueves, 11 de febrero">2月11日（周四）</div>
 <p data-zh="转机全程21小时10分，直飞39€更省时。" data-es="Con escala dura 21 h 10 min; el directo cuesta 39 €.">转机全程21小时10分，直飞39€更省时。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-amsterdam/airfares-mad-ams/" target="_blank" rel="noopener">33 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-amsterdam/airfares-mad-ams/" target="_blank" rel="noopener">33 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/madrid-to-amsterdam/airfares-mad-ams/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Atenas 转机特价" data-es="Vuelo con escala Madrid → Atenas">Madrid → Atenas 转机特价</h3>
@@ -365,7 +368,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="1月17日（周日）" data-es="domingo, 17 de enero">1月17日（周日）</div>
 <p data-zh="转机全程14小时30分，需预留充足时间。" data-es="Con escala dura 14 h 30 min; deja tiempo suficiente.">转机全程14小时30分，需预留充足时间。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/airport-mad-ath/" target="_blank" rel="noopener">37 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/airport-mad-ath/" target="_blank" rel="noopener">37 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/airport-mad-ath/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Estambul 转机特价" data-es="Vuelo con escalas Madrid → Estambul">Madrid → Estambul 转机特价</h3>
@@ -373,7 +376,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="2027年2月13日" data-es="13 de febrero de 2027">2027年2月13日</div>
 <p data-zh="转机单程52€，日期灵活更易找到低价。" data-es="Con escalas; ser flexible con las fechas ayuda a ahorrar.">转机单程52€，日期灵活更易找到低价。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-istanbul/airfares-MAD-IST/" target="_blank" rel="noopener">52 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/flights/madrid-to-istanbul/airfares-MAD-IST/" target="_blank" rel="noopener">52 € ↗<small data-zh="单程起" data-es="solo ida, desde">单程起</small></a><a class="btn" href="https://es.trip.com/flights/madrid-to-istanbul/airfares-MAD-IST/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Monterrey 机票" data-es="Vuelos Madrid → Monterrey">Madrid → Monterrey 机票</h3>
@@ -381,7 +384,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="避开旺季、提前预订并灵活选日期更省钱。" data-es="Evita temporada alta, reserva antes y sé flexible.">避开旺季、提前预订并灵活选日期更省钱。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.iberia.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Monterrey/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Monterrey/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a><a class="btn" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Monterrey/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Jacksonville 机票" data-es="Vuelos Madrid → Jacksonville">Madrid → Jacksonville 机票</h3>
@@ -389,7 +392,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="避开旺季并提前预订，灵活选日期更省。" data-es="Reserva con antelación y evita la temporada alta.">避开旺季并提前预订，灵活选日期更省。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.iberia.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Jacksonville-Florida/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Jacksonville-Florida/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a><a class="btn" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Jacksonville-Florida/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Karachi 机票" data-es="Vuelos Madrid → Karachi">Madrid → Karachi 机票</h3>
@@ -397,14 +400,14 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="在Iberia官网查询出发日期与票价。" data-es="Consulta fechas y precios en la web de Iberia.">在Iberia官网查询出发日期与票价。</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.iberia.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Karachi/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a></div>
+<div class="cardfoot"><a class="price noprice pricelink" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Karachi/" target="_blank" rel="noopener"><span data-zh="官网查实时价" data-es="Precio en la web oficial">官网查实时价</span> ↗</a><a class="btn" href="https://www.iberia.com/es/vuelos-baratos/Madrid-Karachi/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="stay"><h2 data-zh="住宿" data-es="Alojamiento">住宿</h2><div class="grid"><article class="card cheapest" data-city="sevilla">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Sevilla 青旅合住间 U-Sense For You Hostel" data-es="Albergue en Sevilla: U-Sense For You Hostel">Sevilla 青旅合住间 U-Sense For You Hostel</h3>
 <div class="place">Sevilla · Casco Antiguo </div>
 
 <p data-zh="距 Museo de Bellas Artes 步行2分钟" data-es="A 2 min a pie del Museo de Bellas Artes.">距 Museo de Bellas Artes 步行2分钟</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener">12 € ↗<small data-zh="合住间起价" data-es="desde en habitación compartida">合住间起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener">12 € ↗<small data-zh="合住间起价" data-es="desde en habitación compartida">合住间起价</small></a><a class="btn" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 旅馆 Room Gran Vía" data-es="Hostal en Madrid: Room Gran Vía">Madrid 旅馆 Room Gran Vía</h3>
@@ -412,7 +415,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="距 Metro Banco de España 步行4分钟" data-es="A 4 min a pie del metro Banco de España.">距 Metro Banco de España 步行4分钟</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener">18 € ↗<small data-zh="起价" data-es="desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener">18 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 青旅 ST HOTEL-Madrid" data-es="Albergue en Madrid: ST HOTEL-Madrid">Madrid 青旅 ST HOTEL-Madrid</h3>
@@ -420,7 +423,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="有免费 WiFi，步行15分钟到 Santiago Bernabéu" data-es="WiFi gratis y a 15 min a pie del Santiago Bernabéu.">有免费 WiFi，步行15分钟到 Santiago Bernabéu</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-135679391/st-hostel-madrid/" target="_blank" rel="noopener">26 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-135679391/st-hostel-madrid/" target="_blank" rel="noopener">26 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/madrid-hotel-detail-135679391/st-hostel-madrid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid IFEMA 附近双床间" data-es="Habitación twin cerca de IFEMA, Madrid">Madrid IFEMA 附近双床间</h3>
@@ -428,7 +431,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="靠近 Parque de la Quinta de los Molinos 与 IFEMA" data-es="Cerca del Parque de la Quinta de los Molinos e IFEMA.">靠近 Parque de la Quinta de los Molinos 与 IFEMA</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">47 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">47 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 酒店 Hotel101-Madrid" data-es="Hotel en Madrid: Hotel101-Madrid">Madrid 酒店 Hotel101-Madrid</h3>
@@ -436,7 +439,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="驾车2分钟内到 IFEMA，有24小时健身房" data-es="A menos de 2 min en coche de IFEMA; gimnasio 24 h.">驾车2分钟内到 IFEMA，有24小时健身房</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-133721727/hotel101-madrid/" target="_blank" rel="noopener">55 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-133721727/hotel101-madrid/" target="_blank" rel="noopener">55 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/madrid-hotel-detail-133721727/hotel101-madrid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid Centro Chueca 双人间" data-es="Habitación doble en Chueca, Madrid">Madrid Centro Chueca 双人间</h3>
@@ -444,7 +447,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="含税费，摘要显示该价仅剩4间" data-es="Impuestos incluidos; quedaban 4 a ese precio.">含税费，摘要显示该价仅剩4间</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">55 € ↗<small data-zh="含税住宿价" data-es="alojamiento, impuestos incluidos">含税住宿价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">55 € ↗<small data-zh="含税住宿价" data-es="alojamiento, impuestos incluidos">含税住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="barcelona">
 <h3 data-zh="Barcelona 旅馆 Standbyme Ramblas" data-es="Posada en Barcelona: Standbyme Ramblas">Barcelona 旅馆 Standbyme Ramblas</h3>
@@ -452,7 +455,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="距 Teatre Romea 0.24公里，可寄存行李" data-es="A 0,24 km del Teatre Romea; guardaequipaje disponible.">距 Teatre Romea 0.24公里，可寄存行李</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/barcelona-hotel-detail-754245/standbyme-ramblas/" target="_blank" rel="noopener">55 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/barcelona-hotel-detail-754245/standbyme-ramblas/" target="_blank" rel="noopener">55 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/barcelona-hotel-detail-754245/standbyme-ramblas/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="valencia">
 <h3 data-zh="Valencia 酒店 Sercotel Sorolla Palace" data-es="Hotel en Valencia: Sercotel Sorolla Palace">Valencia 酒店 Sercotel Sorolla Palace</h3>
@@ -460,7 +463,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="位于 Valencia 中心，订前确认日期价格" data-es="En el centro de Valencia; confirma fechas y precio.">位于 Valencia 中心，订前确认日期价格</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/valencia-hotel-detail-752855/sercotel-sorolla-palace/" target="_blank" rel="noopener">61 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/valencia-hotel-detail-752855/sercotel-sorolla-palace/" target="_blank" rel="noopener">61 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/valencia-hotel-detail-752855/sercotel-sorolla-palace/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 机场附近小双人间" data-es="Habitación doble pequeña cerca del aeropuerto de Madrid">Madrid 机场附近小双人间</h3>
@@ -468,14 +471,14 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="支持免费取消，适合赶早班机时考虑" data-es="Cancelación gratuita; práctico para vuelos tempranos.">支持免费取消，适合赶早班机时考虑</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">68 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">68 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="bus"><h2 data-zh="巴士" data-es="Autobuses">巴士</h2><div class="grid"><article class="card cheapest" data-city="barcelona">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Barcelona Renfe低价票" data-es="Billete barato de Renfe Madrid → Barcelona">Madrid → Barcelona Renfe低价票</h3>
 <div class="place">Madrid → Barcelona </div>
 
 <p data-zh="学生预算指南列为7欧元起的Renfe路线" data-es="Ruta Renfe desde 7 € citada en una guía de presupuesto estudiantil.">学生预算指南列为7欧元起的Renfe路线</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: s2uspain.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card cheapest" data-city="valencia">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Valencia Renfe低价票" data-es="Billete barato de Renfe Madrid → Valencia">Madrid → Valencia Renfe低价票</h3>
@@ -483,7 +486,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="学生预算指南列为7欧元起的Renfe路线" data-es="Ruta Renfe desde 7 € citada en una guía de presupuesto estudiantil.">学生预算指南列为7欧元起的Renfe路线</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: s2uspain.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card cheapest" data-city="sevilla">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Sevilla Renfe低价票" data-es="Billete barato de Renfe Madrid → Sevilla">Madrid → Sevilla Renfe低价票</h3>
@@ -491,7 +494,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="学生预算指南列为7欧元起的Renfe路线" data-es="Ruta Renfe desde 7 € citada en una guía de presupuesto estudiantil.">学生预算指南列为7欧元起的Renfe路线</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: s2uspain.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://s2uspain.com/es/blog/escapadas-fin-semana-ciudad-universitaria-espana-presupuesto" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card cheapest" data-city="madrid">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Alicante 巴士" data-es="Autobús Madrid → Alicante">Madrid → Alicante 巴士</h3>
@@ -499,7 +502,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="1-3月" data-es="enero-marzo">1-3月</div>
 <p data-zh="1-3月低至7欧元，每日9班，最快4小时40分" data-es="Enero-marzo desde 7 €; 9 servicios al día, desde 4 h 40 min.">1-3月低至7欧元，每日9班，最快4小时40分</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.alsa.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-alacant" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-alacant" target="_blank" rel="noopener">7 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://www.alsa.es/ruta/madrid-alacant" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Benidorm 巴士" data-es="Autobús Madrid → Benidorm">Madrid → Benidorm 巴士</h3>
@@ -507,7 +510,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="1-3月" data-es="enero-marzo">1-3月</div>
 <p data-zh="1-3月低至9欧元，每日10班，最快5小时25分" data-es="Enero-marzo desde 9 €; 10 servicios al día, desde 5 h 25 min.">1-3月低至9欧元，每日10班，最快5小时25分</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.alsa.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-benidorm" target="_blank" rel="noopener">9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-benidorm" target="_blank" rel="noopener">9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://www.alsa.es/ruta/madrid-benidorm" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → A Coruña 巴士" data-es="Autobús Madrid → A Coruña">Madrid → A Coruña 巴士</h3>
@@ -515,7 +518,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="提前7天以上购票" data-es="compra con más de 7 días de antelación">提前7天以上购票</div>
 <p data-zh="官网或App提前7天以上买，Comfort舱9欧元起" data-es="Compra en web o app con más de 7 días; clase Comfort desde 9 €.">官网或App提前7天以上买，Comfort舱9欧元起</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.alsa.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/madrid-galicia" target="_blank" rel="noopener">9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/madrid-galicia" target="_blank" rel="noopener">9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://www.alsa.es/madrid-galicia" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Palencia 巴士" data-es="Autobús Madrid → Palencia">Madrid → Palencia 巴士</h3>
@@ -523,14 +526,14 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="1-3月" data-es="enero-marzo">1-3月</div>
 <p data-zh="1-3月低至10.90欧元，每日12班，最快3小时" data-es="Enero-marzo desde 10,90 €; 12 servicios al día, desde 3 h.">1-3月低至10.90欧元，每日12班，最快3小时</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: www.alsa.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-palencia" target="_blank" rel="noopener">10.9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://www.alsa.es/ruta/madrid-palencia" target="_blank" rel="noopener">10.9 € ↗<small data-zh="起价" data-es="precio desde">起价</small></a><a class="btn" href="https://www.alsa.es/ruta/madrid-palencia" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="play"><h2 data-zh="便宜玩" data-es="Planes baratos">便宜玩</h2><div class="grid"><article class="card cheapest" data-city="madrid">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Aranjuez 近郊火车半日游" data-es="Excursión en Cercanías Madrid → Aranjuez">Madrid → Aranjuez 近郊火车半日游</h3>
 <div class="place">Madrid → Aranjuez </div>
 
 <p data-zh="Atocha乘C-3约41-45分钟，花园免费" data-es="C-3 desde Atocha, 41-45 min; jardines gratis">Atocha乘C-3约41-45分钟，花园免费</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: losviajesdetomi.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">1.7 € ↗<small data-zh="起" data-es="desde">起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">1.7 € ↗<small data-zh="起" data-es="desde">起</small></a><a class="btn" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card cheapest" data-city="madrid">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → El Escorial 近郊火车半日游" data-es="Excursión en Cercanías Madrid → El Escorial">Madrid → El Escorial 近郊火车半日游</h3>
@@ -538,7 +541,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="Chamartín乘C-8约53分钟，可看修道院" data-es="C-8 desde Chamartín, 53 min, con monasterio">Chamartín乘C-8约53分钟，可看修道院</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: losviajesdetomi.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">1.7 € ↗<small data-zh="起" data-es="desde">起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">1.7 € ↗<small data-zh="起" data-es="desde">起</small></a><a class="btn" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid → Cuenca AVE 一日游" data-es="Excursión en AVE Madrid → Cuenca">Madrid → Cuenca AVE 一日游</h3>
@@ -546,7 +549,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="部分日期" data-es="algunos días">部分日期</div>
 <p data-zh="AVE约56-64分钟，可看Casas Colgadas" data-es="AVE de 56 a 64 min; visita las Casas Colgadas">AVE约56-64分钟，可看Casas Colgadas</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: losviajesdetomi.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">7 € ↗<small data-zh="起" data-es="desde">起</small></a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener">7 € ↗<small data-zh="起" data-es="desde">起</small></a><a class="btn" href="https://losviajesdetomi.com/espana/madrid/escapadas/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid Museo del Prado 免费时段" data-es="Museo del Prado gratis en Madrid">Madrid Museo del Prado 免费时段</h3>
@@ -554,7 +557,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="周一至周六18:00-20:00；周日及节假日17:00-19:00" data-es="lun-sáb 18:00-20:00; dom y festivos 17:00-19:00">周一至周六18:00-20:00；周日及节假日17:00-19:00</div>
 <p data-zh="去前在官网确认免费时段和名额" data-es="Confirma horario y aforo en la web oficial">去前在官网确认免费时段和名额</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: infoartedigital.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://infoartedigital.com/museos-gratis-madrid/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://infoartedigital.com/museos-gratis-madrid/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a><a class="btn" href="https://infoartedigital.com/museos-gratis-madrid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid Museo Reina Sofía 免费时段" data-es="Museo Reina Sofía gratis en Madrid">Madrid Museo Reina Sofía 免费时段</h3>
@@ -562,7 +565,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="周一、周三至周六19:00-21:00；周日12:30-14:30" data-es="lun y mié-sáb 19:00-21:00; dom 12:30-14:30">周一、周三至周六19:00-21:00；周日12:30-14:30</div>
 <p data-zh="免费票也要提前在线预订" data-es="Reserva antes en línea, aunque sea gratis">免费票也要提前在线预订</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: rutainolvidable.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a><a class="btn" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid Museo Thyssen-Bornemisza 免费时段" data-es="Museo Thyssen-Bornemisza gratis en Madrid">Madrid Museo Thyssen-Bornemisza 免费时段</h3>
@@ -570,7 +573,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="meta" data-zh="周一12:00-16:00；周六21:00-23:00" data-es="lun 12:00-16:00; sáb 21:00-23:00">周一12:00-16:00；周六21:00-23:00</div>
 <p data-zh="周一免费看常设展，无需门票" data-es="Lunes gratis sin entrada para la colección permanente">周一免费看常设展，无需门票</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: rutainolvidable.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a><a class="btn" href="https://rutainolvidable.com/2026/12/28/viajes/escapadas/museos-gratis-madrid-17129/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid Catedral de la Almudena 免费入场" data-es="Catedral de la Almudena gratis en Madrid">Madrid Catedral de la Almudena 免费入场</h3>
@@ -578,7 +581,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="入场免费，现场会请求捐款" data-es="Entrada libre, se pide un donativo">入场免费，现场会请求捐款</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: atlasmadrid.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://atlasmadrid.es/es/guias/que-ver-en-madrid/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://atlasmadrid.es/es/guias/que-ver-en-madrid/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a><a class="btn" href="https://atlasmadrid.es/es/guias/que-ver-en-madrid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section></main>
 <footer><span data-zh="价格为获取当日官网标价，预订前请在官网确认。美食链接为 Google Maps。" data-es="Precios según la web oficial el día de consulta; confirma antes de reservar. Enlaces de comida: Google Maps.">价格为获取当日官网标价，预订前请在官网确认。美食链接为 Google Maps。</span></footer>
 <script>
@@ -658,7 +661,7 @@ const altOfficial=(cat,exclude)=>{
    const mid=a=>a[Math.floor((a.length-1)/2)];
    const comboCard=(tr,st,kind)=>{
      const total=tr.priceEur+st.priceEur;
-     const line=(d,label)=>'<div class="place">'+label+'：'+escH(brand(d.sourceName))+' · '+escH(d.place)+' · <a class="pricelink" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener"><b>€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗</b></a></div>';
+     const line=(d,label)=>'<div class="place">'+label+'：'+escH(brand(d.sourceName))+' · '+escH(d.place)+' · <a class="pricelink" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener"><b>€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗</b></a> <a class="btn small" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div>';
      return '<article class="cmpitem'+(kind=='low'?' cheapest':' miditem')+'">'
        +'<span class="badge'+(kind=='mid'?' midbadge':'')+'">'+(kind=='low'?'★ ':'')+(zh?(kind=='low'?'推荐 · 最低组合':'中间组合'):(kind=='low'?'Recomendado · combo más barato':'Combo medio'))+'</span>'
        +'<h3>'+(zh?transZh+'+住宿':transEs+' + alojamiento')+'</h3>'
@@ -672,7 +675,7 @@ const altOfficial=(cat,exclude)=>{
      midC='<article class="cmpitem recitem" ><span class="badge recobadge">💡 '+(zh?'推荐':'Recomendado')+'</span>'
        +'<h3>'+escH(alt.sourceName)+'</h3><div class="place">'+escH(alt.place)+'</div>'
        +'<div class="reco">'+(zh?'换个日期（明天或临近几天）可能更便宜，点下面去 '+alt.sourceName+' 官网查实时价。':'Cambiando de fecha (mañana o días cercanos) puede salir más barato; mira el precio en directo en '+alt.sourceName+'.')+'</div>'
-       +'<div class="cardfoot"><a class="price noprice pricelink" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'官网查实时价':'Precio en la web oficial')+' ↗</a></div></article>';}
+       +'<div class="cardfoot"><a class="price noprice pricelink" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'官网查实时价':'Precio en la web oficial')+' ↗</a><a class="btn" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div></article>';}
    out.innerHTML='<div class="cmphead">'+escH(head)+'</div><div class="cmpgrid cmpfeatured">'+lowC+midC+'</div>';
    return;}
  if(!items.length){
@@ -696,7 +699,7 @@ const altOfficial=(cat,exclude)=>{
      +(d.tip?'<p>'+escH(zh?d.tip:(d.tipEs||d.tip))+'</p>':'')
      +reco
      +'<div class="src">'+(zh?'来源':'Fuente')+': '+escH(d.sourceName)+(d._reco?'':(zh?' 官网 · 抓取日期':' · consultado el')+' '+ASOF)+'</div>'
-     +'<div class="cardfoot">'+price+'</div></article>';
+     +'<div class="cardfoot">'+price+'<a class="btn" href="'+escH(href)+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div></article>';
  };
  // two slots always: cheapest + middle price; if only one official price is
  // on file, second slot is a recommended other-official entry (no fake price)
