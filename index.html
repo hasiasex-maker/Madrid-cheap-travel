@@ -658,7 +658,8 @@ const TRIPCITY={madrid:357,barcelona:40795,valencia:1351,sevilla:1350};
 const PLATFORMS={flight:['Booking.com','Iberia','Trip.com','Skyscanner','Kayak','eDreams','Ryanair','Vueling'],train:['Renfe','Trip.com','Trainline','Omio','Ouigo'],stay:['Agoda','Booking.com','Trip.com','Expedia','Hotels.com','Airbnb','Trivago']};
 const altOfficial=(cat,exclude,force)=>{
  const order=PLATFORMS[cat];
- const b=force||order.find(x=>x!==exclude)||order[0];
+ const recoOrder={flight:['Iberia','Skyscanner','Trip.com','Kayak','eDreams','Ryanair','Vueling','Booking.com'],train:['Trip.com','Trainline','Omio','Ouigo','Renfe'],stay:['Agoda','Expedia','Trip.com','Hotels.com','Airbnb','Trivago','Booking.com']}[cat];
+ const b=force||recoOrder.find(x=>x!==exclude)||order[0];
  const F=slug(from)||'madrid', T=slug(to)||'barcelona';
  let url;
  if(b=='Iberia')url='https://www.iberia.com/es/vuelos-baratos/'+capSlug(from||'Madrid')+'-'+capSlug(to||'Barcelona')+'/';
