@@ -15,6 +15,12 @@ header{background:linear-gradient(rgba(60,10,5,.38),rgba(60,10,5,.55)),url('data
 header h1{margin:0 0 10px;font-size:36px;text-shadow:0 2px 10px rgba(0,0,0,.55)}
 header p{margin:0;font-size:16px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 @media(max-width:640px){header{padding:48px 14px 42px}header h1{font-size:27px}header p{font-size:14px}}
+.official{max-width:1100px;margin:0 auto;padding:22px 14px 2px}
+.official h2{margin:0 0 12px}
+.ogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ocard{background:#fff;border:1px solid #e8e0d4;border-radius:14px;padding:16px;text-decoration:none;color:#222;display:block}
+.ocard:hover{border-color:#b03a2e;box-shadow:0 2px 10px rgba(176,58,46,.15)}
+.ocard b{font-size:18px;color:#b03a2e} .ocard span{display:block;color:#555;font-size:14px;margin-top:5px;line-height:1.5}
 .bar{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5ddd2;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:5}
 .bar nav a{margin-right:12px;color:#b03a2e;text-decoration:none;font-weight:600}
 .chip{border:1px solid #ccc;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
@@ -37,6 +43,13 @@ footer{text-align:center;color:#888;font-size:13px;padding:24px}
 <body>
 <header><h1 data-zh="马德里西班牙便宜游" data-es="Viajar barato por Madrid y España">马德里西班牙便宜游</h1>
 <p data-zh="便宜美食 · 火车 · 机票 · 住宿，官网价格对比，每周更新（更新于 2026-12-29）" data-es="Comida, trenes, vuelos y alojamiento baratos, precios de webs oficiales, actualizado cada semana (2026-12-29)">便宜美食 · 火车 · 机票 · 住宿，官网价格对比，每周更新（更新于 2026-12-29）</p></header>
+<section class="official"><h2 data-zh="直接去这些网站搜" data-es="Busca directamente en estas webs">直接去这些网站搜</h2>
+<div class="ogrid">
+<a class="ocard" href="https://www.renfe.com" target="_blank" rel="noopener"><b>Renfe</b><span data-zh="火车票官网，AVE / Avlo 高铁" data-es="Web oficial de trenes AVE / Avlo">火车票官网，AVE / Avlo 高铁</span></a>
+<a class="ocard" href="https://www.booking.com" target="_blank" rel="noopener"><b>Booking.com</b><span data-zh="酒店、公寓、青旅" data-es="Hoteles, apartamentos y hostales">酒店、公寓、青旅</span></a>
+<a class="ocard" href="https://www.trip.com" target="_blank" rel="noopener"><b>Trip.com</b><span data-zh="机票、酒店、火车票" data-es="Vuelos, hoteles y trenes">机票、酒店、火车票</span></a>
+<a class="ocard" href="https://www.iberia.com" target="_blank" rel="noopener"><b>Iberia</b><span data-zh="伊比利亚航空机票官网" data-es="Web oficial de vuelos de Iberia">伊比利亚航空机票官网</span></a>
+</div></section>
 <div class="bar"><nav><a href="#food" data-zh="美食" data-es="Comida">美食</a><a href="#train" data-zh="火车票" data-es="Trenes">火车票</a><a href="#flight" data-zh="机票" data-es="Vuelos">机票</a><a href="#stay" data-zh="住宿" data-es="Alojamiento">住宿</a><a href="#bus" data-zh="巴士" data-es="Autobuses">巴士</a><a href="#play" data-zh="便宜玩" data-es="Planes baratos">便宜玩</a></nav><button class="chip" data-city="all" data-zh="全部城市" data-es="Todas">全部城市</button><button class="chip" data-city="madrid" data-zh="马德里" data-es="Madrid">马德里</button><button class="chip" data-city="barcelona" data-zh="巴塞罗那" data-es="Barcelona">巴塞罗那</button><button class="chip" data-city="valencia" data-zh="瓦伦西亚" data-es="Valencia">瓦伦西亚</button><button class="chip" data-city="sevilla" data-zh="塞维利亚" data-es="Sevilla">塞维利亚</button>
 <span class="lang"><button id="lz" class="on">中文</button> <button id="le">Español</button></span></div>
 <main><section id="food"><h2 data-zh="美食" data-es="Comida">美食</h2><div class="grid"><article class="card cheapest" data-city="sevilla">
@@ -484,7 +497,7 @@ function apply(){
  document.getElementById('le').classList.toggle('on',lang=='es');
  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.city==city));
  document.querySelectorAll('.card').forEach(c=>c.style.display=(city=='all'||c.dataset.city==city)?'':'none');
- document.querySelectorAll('section').forEach(s=>{
+ document.querySelectorAll('section[id]').forEach(s=>{
    const any=[...s.querySelectorAll('.card')].some(c=>c.style.display!='none');
    s.style.display=any?'':'none';});
  localStorage.setItem('lang',lang);
