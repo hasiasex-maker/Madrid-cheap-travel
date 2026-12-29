@@ -76,6 +76,9 @@ a.pricelink:hover small{color:#FFE0DE}
 .cmpcard-box{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(26,43,73,.07);padding:24px 22px}
 .cmpcard-box h2{margin:0 0 8px;font-size:23px}
 .cmpdesc{color:#5A6B84;font-size:14px;line-height:1.65;margin:0 0 18px}
+.pricenote{background:#FFF8E1;border:1px solid #FFE082;color:#7A5A00;border-radius:10px;padding:11px 14px;font-size:14px;line-height:1.6;margin:0 0 18px}
+.pricenote b{color:#5D4500}
+main .pricenote{margin:26px 0 0}
 .cmptabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 .cmptabs button{border:1px solid #D6DEE8;background:#fff;color:#1A2B49;border-radius:999px;padding:10px 24px;cursor:pointer;font-size:16px;font-weight:600}
 .cmptabs button.on{background:#D32F2F;color:#fff;border-color:#D32F2F}
@@ -124,7 +127,8 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 </div></div>
 <section class="compare" id="compare"><div class="cmpcard-box">
 <h2 data-zh="比价：同一行程，几个网站一起比" data-es="Compara: el mismo viaje en varias webs">比价：同一行程，几个网站一起比</h2>
-<p class="cmpdesc" data-zh="火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。只用各官网写明的价格：★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。价格为每周更新时官网标价（获取于 2026-12-29），日期仅供参考，预订前请在官网确认。" data-es="Trenes: Renfe y Trip.com; vuelos: Iberia, Trip.com y Booking; alojamiento: Booking y Trip.com. Solo precios de webs oficiales: ★ recomendado es el más barato y el segundo es el precio medio; si solo hay un precio oficial, el segundo recomienda mirar otra web oficial (cambiando de fecha puede salir más barato). Pulsa el precio para ir a la web oficial. Precios consultados el 2026-12-29; la fecha es orientativa, confirma en la web oficial.">火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。只用各官网写明的价格：★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。价格为每周更新时官网标价（获取于 2026-12-29），日期仅供参考，预订前请在官网确认。</p>
+<p class="cmpdesc" data-zh="火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。" data-es="Trenes: Renfe y Trip.com; vuelos: Iberia, Trip.com y Booking; alojamiento: Booking y Trip.com. ★ recomendado es el más barato y el segundo es el precio medio; si solo hay un precio oficial, el segundo recomienda mirar otra web oficial (cambiando de fecha puede salir más barato). Pulsa el precio para ir a la web oficial.">火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。</p>
+<p class="pricenote" data-zh="⚠️ 价格说明：下面都是每周更新时抓到的官网起价（抓取日期 2026-12-29），不是你所选日期的实时价。住宿是每晚起价；日期不同价格差很多——比如显示 55 €/晚起，选旺季日期点进去可能变成 160 多 €。点进去以官网实时价为准，预订前请在官网确认。" data-es="⚠️ Sobre los precios: son precios «desde» de las webs oficiales recogidos en la actualización semanal (2026-12-29), no el precio en directo de tus fechas. El alojamiento es desde por noche; según la fecha puede variar mucho: por ejemplo, 55 €/noche desde puede convertirse en más de 160 € en temporada alta. El precio válido es el que veas en la web oficial; confírmalo antes de reservar.">⚠️ 价格说明：下面都是每周更新时抓到的官网起价（抓取日期 2026-12-29），不是你所选日期的实时价。住宿是每晚起价；日期不同价格差很多——比如显示 55 €/晚起，选旺季日期点进去可能变成 160 多 €。点进去以官网实时价为准，预订前请在官网确认。</p>
 <div class="cmptabs">
 <button data-cat="flight" class="on" data-zh="机票" data-es="Vuelos">机票</button>
 <button data-cat="train" data-zh="火车票" data-es="Trenes">火车票</button>
@@ -148,7 +152,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <a class="ocard" href="https://www.trip.com" target="_blank" rel="noopener"><span class="oicon">✈️</span><span><b>Trip.com</b><span data-zh="机票、酒店、火车票" data-es="Vuelos, hoteles y trenes">机票、酒店、火车票</span></span></a>
 <a class="ocard" href="https://www.iberia.com" target="_blank" rel="noopener"><span class="oicon">🛫</span><span><b>Iberia</b><span data-zh="伊比利亚航空机票官网" data-es="Web oficial de vuelos de Iberia">伊比利亚航空机票官网</span></span></a>
 </div></section>
-<main><section id="food"><h2 data-zh="美食" data-es="Comida">美食</h2><div class="grid"><article class="card cheapest" data-city="sevilla">
+<main><p class="pricenote" data-zh="⚠️ 本页价格都是每周更新的官网起价（抓取日期 2026-12-29），住宿为每晚起价，不是实时价。点进去选的日期不同，价格可能更高，以官网实时价为准。" data-es="⚠️ Los precios de esta página son precios «desde» de webs oficiales de la actualización semanal (2026-12-29); el alojamiento es desde por noche, no es precio en directo. Según tus fechas puede salir más caro; el precio válido es el de la web oficial.">⚠️ 本页价格都是每周更新的官网起价（抓取日期 2026-12-29），住宿为每晚起价，不是实时价。点进去选的日期不同，价格可能更高，以官网实时价为准。</p><section id="food"><h2 data-zh="美食" data-es="Comida">美食</h2><div class="grid"><article class="card cheapest" data-city="sevilla">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Sevilla便宜tapas：Bodeguitas Antonio Romero" data-es="Tapas baratas en Sevilla: Bodeguitas Antonio Romero">Sevilla便宜tapas：Bodeguitas Antonio Romero</h3>
 <div class="place">Sevilla, Antonia Díaz 19 </div>
 
@@ -407,7 +411,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="距 Museo de Bellas Artes 步行2分钟" data-es="A 2 min a pie del Museo de Bellas Artes.">距 Museo de Bellas Artes 步行2分钟</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener">12 € ↗<small data-zh="合住间起价" data-es="desde en habitación compartida">合住间起价</small></a><a class="btn" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener">12 € ↗<small data-zh="每晚起 · 合住间" data-es="desde por noche · habitación compartida">每晚起 · 合住间</small></a><a class="btn" href="https://es.trip.com/hotels/sevilla-hotel-detail-15845335/u-sense-for-you-hostel-sevilla/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 旅馆 Room Gran Vía" data-es="Hostal en Madrid: Room Gran Vía">Madrid 旅馆 Room Gran Vía</h3>
@@ -415,7 +419,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="距 Metro Banco de España 步行4分钟" data-es="A 4 min a pie del metro Banco de España.">距 Metro Banco de España 步行4分钟</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener">18 € ↗<small data-zh="起价" data-es="desde">起价</small></a><a class="btn" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener">18 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/madrid-hotel-detail-107876920/room-gran-va/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 青旅 ST HOTEL-Madrid" data-es="Albergue en Madrid: ST HOTEL-Madrid">Madrid 青旅 ST HOTEL-Madrid</h3>
@@ -431,7 +435,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="靠近 Parque de la Quinta de los Molinos 与 IFEMA" data-es="Cerca del Parque de la Quinta de los Molinos e IFEMA.">靠近 Parque de la Quinta de los Molinos 与 IFEMA</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">47 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">47 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=IFEMA%20/%20Parque%20de%20la%20Quinta%20de%20los%20Molinos%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="madrid">
 <h3 data-zh="Madrid 酒店 Hotel101-Madrid" data-es="Hotel en Madrid: Hotel101-Madrid">Madrid 酒店 Hotel101-Madrid</h3>
@@ -447,7 +451,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="含税费，摘要显示该价仅剩4间" data-es="Impuestos incluidos; quedaban 4 a ese precio.">含税费，摘要显示该价仅剩4间</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">55 € ↗<small data-zh="含税住宿价" data-es="alojamiento, impuestos incluidos">含税住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">55 € ↗<small data-zh="每晚起 · 含税" data-es="desde por noche · impuestos incluidos">每晚起 · 含税</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Centro%20/%20Chueca%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article>
 <article class="card" data-city="barcelona">
 <h3 data-zh="Barcelona 旅馆 Standbyme Ramblas" data-es="Posada en Barcelona: Standbyme Ramblas">Barcelona 旅馆 Standbyme Ramblas</h3>
@@ -471,7 +475,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 
 <p data-zh="支持免费取消，适合赶早班机时考虑" data-es="Cancelación gratuita; práctico para vuelos tempranos.">支持免费取消，适合赶早班机时考虑</p>
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: es.trip.com · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
-<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">68 € ↗<small data-zh="住宿价" data-es="precio de alojamiento">住宿价</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
+<div class="cardfoot"><a class="price pricelink" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener">68 € ↗<small data-zh="每晚起" data-es="desde por noche">每晚起</small></a><a class="btn" href="https://es.trip.com/hotels/list?cityId=357&amp;keyword=Aeropuerto%20Adolfo%20Su%C3%A1rez%20Madrid-Barajas%20Madrid&amp;locale=es-ES&amp;curr=EUR" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section><section id="bus"><h2 data-zh="巴士" data-es="Autobuses">巴士</h2><div class="grid"><article class="card cheapest" data-city="barcelona">
 <span class="badge" data-zh="最低价" data-es="Más barato">最低价</span><h3 data-zh="Madrid → Barcelona Renfe低价票" data-es="Billete barato de Renfe Madrid → Barcelona">Madrid → Barcelona Renfe低价票</h3>
 <div class="place">Madrid → Barcelona </div>
@@ -583,7 +587,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div class="src"><span data-zh="来源" data-es="Fuente">来源</span>: atlasmadrid.es · <span data-zh="获取于" data-es="consultado el">获取于</span> 2026-12-29</div>
 <div class="cardfoot"><a class="price pricelink" href="https://atlasmadrid.es/es/guias/que-ver-en-madrid/" target="_blank" rel="noopener"><span data-zh="免费" data-es="gratis">免费</span> ↗</a><a class="btn" href="https://atlasmadrid.es/es/guias/que-ver-en-madrid/" target="_blank" rel="noopener" data-zh="去看看 ↗" data-es="Ver ↗">去看看 ↗</a></div>
 </article></div></section></main>
-<footer><span data-zh="价格为获取当日官网标价，预订前请在官网确认。美食链接为 Google Maps。" data-es="Precios según la web oficial el día de consulta; confirma antes de reservar. Enlaces de comida: Google Maps.">价格为获取当日官网标价，预订前请在官网确认。美食链接为 Google Maps。</span></footer>
+<footer><span data-zh="价格为每周更新的官网起价（抓取日期 2026-12-29），住宿为每晚起价；点进去以官网实时价为准，预订前请在官网确认。美食链接为 Google Maps。" data-es="Precios «desde» de webs oficiales de la actualización semanal (2026-12-29); alojamiento desde por noche. El precio válido es el de la web oficial; confírmalo antes de reservar. Enlaces de comida: Google Maps.">价格为每周更新的官网起价（抓取日期 2026-12-29），住宿为每晚起价；点进去以官网实时价为准，预订前请在官网确认。美食链接为 Google Maps。</span></footer>
 <script>
 let lang=localStorage.getItem('lang')||'zh', city='all';
 function apply(){
@@ -609,6 +613,11 @@ const ALIAS={'马德里':'madrid','巴塞罗那':'barcelona','瓦伦西亚':'val
 const cnorm=s=>{s=(s||'').trim().toLowerCase(); if(ALIAS[s])s=ALIAS[s]; return s.normalize('NFD').replace(/[̀-ͯ]/g,'');};
 const brand=n=>/renfe/i.test(n)?'Renfe':/trip\.com/i.test(n)?'Trip.com':/iberia/i.test(n)?'Iberia':/booking/i.test(n)?'Booking.com':n;
 const OFFICIAL={train:[['Renfe','https://www.renfe.com'],['Trip.com','https://www.trip.com']],flight:[['Iberia','https://www.iberia.com'],['Trip.com','https://www.trip.com'],['Booking.com','https://www.booking.com']],stay:[['Booking.com','https://www.booking.com'],['Trip.com','https://www.trip.com']]};
+const priceLbl=(d,zh)=>{let l=zh?(d.priceLabel||''):(d.priceLabelEs||d.priceLabel||'');
+ if(d.category=='stay'){ if(zh&&!l.includes('每晚')){const x=l.replace('起价','').replace('住宿价','').trim(); l='每晚起'+(x?' · '+x:'');}
+   if(!zh&&!/noche/i.test(l)){const x=l.replace('desde en ','').replace('desde','').replace('precio de alojamiento','').replace('alojamiento, ','').trim(); l='desde por noche'+(x?' · '+x:'');} }
+ else if(d.priceEur!=null){ if(zh&&!l.includes('起'))l=l?l+' · 起价':'起价'; if(!zh&&!/desde/i.test(l))l=l?l+' · desde':'desde'; }
+ return l;};
 const escH=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function runCmp(){
  const from=document.getElementById('cmpFrom').value, to=document.getElementById('cmpTo').value, date=document.getElementById('cmpDate').value, date2=document.getElementById('cmpDate2').value;
@@ -649,6 +658,7 @@ const altOfficial=(cat,exclude)=>{
  items.sort((a,b)=>(a.priceEur==null)-(b.priceEur==null)||(a.priceEur||0)-(b.priceEur||0));
  const out=document.getElementById('cmpOut'), zh=lang=='zh';
  const head=[(from&&to)?from+' → '+to:(to||from),date?(date+(date2?' → '+date2:'')):'',zh?'价格从低到高':'de más barato a más caro'].filter(Boolean).join(' · ');
+ const priceNote='<p class="pricenote">'+(zh?'⚠️ 官网起价（每周更新，抓取日期 '+ASOF+'），住宿为每晚起价；你选的日期点进去可能更贵，以官网实时价为准。':'⚠️ Precios «desde» oficiales (actualización semanal, '+ASOF+'); alojamiento desde por noche. En tus fechas puede salir más caro; el precio válido es el de la web oficial.')+'</p>';
  if(cmpCat=='flightstay'||cmpCat=='trainstay'){
    const isFlight=cmpCat=='flightstay', transCat=isFlight?'flight':'train';
    const transZh=isFlight?'机票':'火车票', transEs=isFlight?'Vuelo':'Tren';
@@ -661,13 +671,13 @@ const altOfficial=(cat,exclude)=>{
    const mid=a=>a[Math.floor((a.length-1)/2)];
    const comboCard=(tr,st,kind)=>{
      const total=tr.priceEur+st.priceEur;
-     const line=(d,label)=>'<div class="place">'+label+'：'+escH(brand(d.sourceName))+' · '+escH(d.place)+' · <a class="pricelink" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener"><b>€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗</b></a> <a class="btn small" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div>';
+     const line=(d,label)=>'<div class="place">'+label+'：'+escH(brand(d.sourceName))+' · '+escH(d.place)+' · <a class="pricelink" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener"><b>€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗</b></a> <small>'+escH(priceLbl(d,zh))+'</small> <a class="btn small" href="'+escH(deepUrl(d))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div>';
      return '<article class="cmpitem'+(kind=='low'?' cheapest':' miditem')+'">'
        +'<span class="badge'+(kind=='mid'?' midbadge':'')+'">'+(kind=='low'?'★ ':'')+(zh?(kind=='low'?'推荐 · 最低组合':'中间组合'):(kind=='low'?'Recomendado · combo más barato':'Combo medio'))+'</span>'
        +'<h3>'+(zh?transZh+'+住宿':transEs+' + alojamiento')+'</h3>'
        +line(tr,zh?transZh:transEs)+line(st,zh?'住宿':'Alojamiento')
        +'<div class="src">'+(zh?'来源官网 · 抓取日期':'Webs oficiales · consultado el')+' '+ASOF+'</div>'
-       +'<div class="cardfoot"><div class="price">€'+total.toLocaleString('es-ES',{minimumFractionDigits:total%1?2:0})+' <small>'+(zh?'合计（'+transZh+'+住宿）':'total ('+transEs.toLowerCase()+' + alojamiento)')+'</small></div></div></article>';
+       +'<div class="cardfoot"><div class="price">€'+total.toLocaleString('es-ES',{minimumFractionDigits:total%1?2:0})+' <small>'+(zh?'合计起（'+transZh+'起价+住宿每晚起）':'total desde ('+transEs.toLowerCase()+' desde + alojamiento desde por noche)')+'</small></div></div></article>';
    };
    const lowC=comboCard(trains[0],stays[0],'low');
    let midC=(trains.length>1||stays.length>1)?comboCard(mid(trains),mid(stays),'mid'):'';
@@ -676,7 +686,7 @@ const altOfficial=(cat,exclude)=>{
        +'<h3>'+escH(alt.sourceName)+'</h3><div class="place">'+escH(alt.place)+'</div>'
        +'<div class="reco">'+(zh?'换个日期（明天或临近几天）可能更便宜，点下面去 '+alt.sourceName+' 官网查实时价。':'Cambiando de fecha (mañana o días cercanos) puede salir más barato; mira el precio en directo en '+alt.sourceName+'.')+'</div>'
        +'<div class="cardfoot"><a class="price noprice pricelink" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'官网查实时价':'Precio en la web oficial')+' ↗</a><a class="btn" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div></article>';}
-   out.innerHTML='<div class="cmphead">'+escH(head)+'</div><div class="cmpgrid cmpfeatured">'+lowC+midC+'</div>';
+   out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+priceNote+'<div class="cmpgrid cmpfeatured">'+lowC+midC+'</div>';
    return;}
  if(!items.length){
    const links=OFFICIAL[cmpCat].map(x=>'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>').join(' · ');
@@ -686,7 +696,7 @@ const altOfficial=(cat,exclude)=>{
  const midItem=priced.length>1?priced[Math.floor((priced.length-1)/2)]:null;
  const cardHtml=(d,kind)=>{
    const b=brand(d.sourceName), href=deepUrl(d);
-   const price=d.priceEur!=null?'<a class="price pricelink" href="'+escH(href)+'" target="_blank" rel="noopener">€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗<small>'+escH(zh?d.priceLabel:(d.priceLabelEs||d.priceLabel))+'</small></a>'
+   const price=d.priceEur!=null?'<a class="price pricelink" href="'+escH(href)+'" target="_blank" rel="noopener">€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' ↗<small>'+escH(priceLbl(d,zh))+'</small></a>'
      :'<a class="price noprice pricelink" href="'+escH(href)+'" target="_blank" rel="noopener">'+(zh?'官网查实时价':'Precio en la web oficial')+' ↗</a>';
    const badge=kind=='low'?'<span class="badge">★ '+(zh?'推荐 · 最低价':'Recomendado · más barato')+'</span>'
      :kind=='mid'?'<span class="badge midbadge">'+(zh?'中间价':'Precio medio')+'</span>'
@@ -712,12 +722,25 @@ const altOfficial=(cat,exclude)=>{
    featured.push(cardHtml(altOfficial(cmpCat,brand(base.sourceName)),'reco'));
  }
  const rest=items.filter(d=>!shown.has(d));
- out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'
+ out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+priceNote
    +(featured.length?'<div class="cmpgrid cmpfeatured">'+featured.join('')+'</div>':'')
    +(rest.length?'<details class="cmprest"><summary>'+(zh?'其他官网结果（'+rest.length+'）':'Otros resultados oficiales ('+rest.length+')')+'</summary><div class="cmpgrid">'+rest.map(d=>cardHtml(d,'')).join('')+'</div></details>':'');
 }
 document.querySelectorAll('.cmptabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.cmptabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cmpCat=b.dataset.cat;runCmp();});
+// Date linkage: picking a departure date moves the return picker to the
+// same month (min = departure, default value = departure + 2 days), so the
+// calendar opens there instead of back in the current month.
+const _d1=document.getElementById('cmpDate'), _d2=document.getElementById('cmpDate2');
+const _iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const _today=_iso(new Date());
+_d1.min=_today; _d2.min=_today;
+const _syncReturn=()=>{ if(!_d1.value){_d2.min=_today;return;}
+  _d2.min=_d1.value;
+  if(!_d2.value||_d2.value<=_d1.value){const r=new Date(_d1.value+'T00:00:00');r.setDate(r.getDate()+2);_d2.value=_iso(r);} };
+_d1.addEventListener('change',_syncReturn);
+_d1.addEventListener('input',_syncReturn);
+_d2.addEventListener('focus',_syncReturn);
 document.getElementById('cmpGo').onclick=runCmp;
 ['cmpFrom','cmpTo','cmpDate','cmpDate2'].forEach(id=>document.getElementById(id).addEventListener('keydown',e=>{if(e.key=='Enter')runCmp();}));
 const _apply=apply; apply=function(){_apply();runCmp();};
