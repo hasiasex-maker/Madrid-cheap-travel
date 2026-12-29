@@ -83,6 +83,12 @@ main section{margin-top:32px;scroll-margin-top:76px}
 .cmpitem{border:1px solid #E8EDF3;border-radius:14px;padding:18px;position:relative;display:flex;flex-direction:column}
 .cmpitem.cheapest{border:2px solid #2E9E5B;box-shadow:0 8px 22px rgba(46,158,91,.16)}
 .cmpitem .badge{background:#2E9E5B}
+.cmpitem .midbadge{background:#FF6F00}
+.cmpitem.miditem{border:2px solid #FF6F00}
+.cmpfeatured{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.cmprest{margin-top:16px}
+.cmprest summary{cursor:pointer;color:#D32F2F;font-weight:700;font-size:15px;padding:8px 0}
+.cmprest .cmpgrid{margin-top:10px}
 .cmpitem h3{margin:0 90px 6px 0;font-size:17px}
 .cmpitem p{color:#41536E;font-size:14px;line-height:1.6;margin:8px 0 0;flex:1}
 .cmpnone{color:#5A6B84;font-size:15px;line-height:1.7}
@@ -608,19 +614,28 @@ function runCmp(){
    const links=OFFICIAL[cmpCat].map(x=>'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>').join(' · ');
    out.innerHTML='<div class="cmphead">'+escH(head)+'</div><p class="cmpnone">'+(zh?'暂无该行程价格（每周更新数据里没有），去官网搜：':'Sin precios para este viaje en los datos semanales; busca en las webs oficiales: ')+links+'</p>';
    return;}
- const priced=items.filter(d=>d.priceEur!=null).map(d=>d.priceEur), low=priced.length?Math.min(...priced):null;
- out.innerHTML='<div class="cmphead">'+escH(head)+'</div><div class="cmpgrid">'+items.map(d=>{
-   const b=brand(d.sourceName), cheap=low!=null&&d.priceEur==low;
+ const priced=items.filter(d=>d.priceEur!=null), low=priced.length?priced[0].priceEur:null;
+ const midItem=priced.length>1?priced[Math.floor((priced.length-1)/2)]:null;
+ const cardHtml=(d,kind)=>{
+   const b=brand(d.sourceName);
    const price=d.priceEur!=null?'<div class="price">€'+d.priceEur.toLocaleString('es-ES',{minimumFractionDigits:d.priceEur%1?2:0})+' <small>'+escH(zh?d.priceLabel:(d.priceLabelEs||d.priceLabel))+'</small></div>'
      :'<div class="price noprice">'+(zh?'官网未标明价格':'Precio no indicado en la web oficial')+'</div>';
-   return '<article class="cmpitem'+(cheap?' cheapest':'')+'">'
-     +(cheap?'<span class="badge">★ '+(zh?'最低价':'Más barato')+'</span>':'')
+   const badge=kind=='low'?'<span class="badge">★ '+(zh?'最低价':'Más barato')+'</span>'
+     :kind=='mid'?'<span class="badge midbadge">'+(zh?'中间价':'Precio medio')+'</span>':'';
+   return '<article class="cmpitem'+(kind=='low'?' cheapest':kind=='mid'?' miditem':'')+'">'
+     +badge
      +'<h3>'+escH(b)+'</h3><div class="place">'+escH(d.place)+'</div>'
      +(d.dateHint?'<div class="meta">'+escH(zh?d.dateHint:(d.dateHintEs||d.dateHint))+'</div>':'')
      +'<p>'+escH(zh?d.tip:(d.tipEs||d.tip))+'</p>'
      +'<div class="src">'+(zh?'来源':'Fuente')+': '+escH(d.sourceName)+' '+(zh?'官网 · 抓取日期':'· consultado el')+' '+ASOF+'</div>'
      +'<div class="cardfoot">'+price+'<a class="btn" href="'+escH(d.sourceUrl)+'" target="_blank" rel="noopener">'+(zh?'去'+b+'看':'Ver en '+b)+' ↗</a></div></article>';
- }).join('')+'</div>';
+ };
+ const featured=[]; if(priced.length)featured.push(cardHtml(priced[0],'low'));
+ if(midItem&&midItem!==priced[0])featured.push(cardHtml(midItem,'mid'));
+ const rest=items.filter(d=>d!==priced[0]&&d!==midItem);
+ out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'
+   +(featured.length?'<div class="cmpgrid cmpfeatured">'+featured.join('')+'</div>':'')
+   +(rest.length?'<details class="cmprest"><summary>'+(zh?'其他官网结果（'+rest.length+'）':'Otros resultados oficiales ('+rest.length+')')+'</summary><div class="cmpgrid">'+rest.map(d=>cardHtml(d,'')).join('')+'</div></details>':'');
 }
 document.querySelectorAll('.cmptabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.cmptabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cmpCat=b.dataset.cat;runCmp();});
