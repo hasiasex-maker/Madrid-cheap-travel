@@ -101,6 +101,7 @@ main .pricenote{margin:26px 0 0}
 .cmprest .cmpgrid{margin-top:10px}
 .cmpitem h3{margin:0 90px 6px 0;font-size:17px}
 .cmpitem p{color:#41536E;font-size:14px;line-height:1.6;margin:8px 0 0;flex:1}
+.moreopts{margin-top:16px}.moreopts h4{margin:0 0 10px;font-size:15px;color:#1A2B49}.moreopts .opts{display:flex;flex-wrap:wrap;gap:8px}.moreopts a{border:1px solid #D6DEE8;background:#fff;color:#D32F2F;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;font-size:14px}.moreopts a:hover{border-color:#D32F2F;background:#FFF3F3}.quickdest{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.quickdest button{border:1px solid #D6DEE8;background:#fff;color:#1A2B49;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}.quickdest button:hover{border-color:#D32F2F;color:#D32F2F}
 .cmpnone{color:#5A6B84;font-size:15px;line-height:1.7}
 .cmpnone a{font-weight:700}
 @media(max-width:640px){.cmpform{grid-template-columns:1fr}.cmpgrid{grid-template-columns:1fr}.cmpcard-box{padding:20px 16px}}
@@ -127,7 +128,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 </div></div>
 <section class="compare" id="compare"><div class="cmpcard-box">
 <h2 data-zh="比价：同一行程，几个网站一起比" data-es="Compara: el mismo viaje en varias webs">比价：同一行程，几个网站一起比</h2>
-<p class="cmpdesc" data-zh="火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com、Agoda。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。" data-es="Trenes: Renfe y Trip.com; vuelos: Iberia, Trip.com y Booking; alojamiento: Booking, Trip.com y Agoda. ★ recomendado es el más barato y el segundo es el precio medio; si solo hay un precio oficial, el segundo recomienda mirar otra web oficial (cambiando de fecha puede salir más barato). Pulsa el precio para ir a la web oficial.">火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。</p>
+<p class="cmpdesc" data-zh="火车比 Renfe、Trip.com、Trainline、Omio；机票比 Iberia、Trip.com、Booking、Skyscanner、Kayak、eDreams；住宿比 Booking、Trip.com、Agoda、Expedia、Hotels.com、Airbnb。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。" data-es="Trenes: Renfe, Trip.com, Trainline y Omio; vuelos: Iberia, Trip.com, Booking, Skyscanner, Kayak y eDreams; alojamiento: Booking, Trip.com, Agoda, Expedia, Hotels.com y Airbnb. ★ recomendado es el más barato y el segundo es el precio medio; si solo hay un precio oficial, el segundo recomienda mirar otra web oficial (cambiando de fecha puede salir más barato). Pulsa el precio para ir a la web oficial.">火车比 Renfe、Trip.com；机票比 Iberia、Trip.com、Booking；住宿比 Booking、Trip.com。★推荐是最便宜的，第二个是中间价；只有一个官网价时，第二个推荐去另一家官网查实时价（换个日期可能更便宜）。点价格直接跳官网。</p>
 <p class="pricenote" data-zh="⚠️ 价格说明：下面都是每周更新时抓到的官网起价（抓取日期 2026-12-29），不是你所选日期的实时价。住宿是每晚起价；日期不同价格差很多——比如显示 55 €/晚起，选旺季日期点进去可能变成 160 多 €。点进去以官网实时价为准，预订前请在官网确认。" data-es="⚠️ Sobre los precios: son precios «desde» de las webs oficiales recogidos en la actualización semanal (2026-12-29), no el precio en directo de tus fechas. El alojamiento es desde por noche; según la fecha puede variar mucho: por ejemplo, 55 €/noche desde puede convertirse en más de 160 € en temporada alta. El precio válido es el que veas en la web oficial; confírmalo antes de reservar.">⚠️ 价格说明：下面都是每周更新时抓到的官网起价（抓取日期 2026-12-29），不是你所选日期的实时价。住宿是每晚起价；日期不同价格差很多——比如显示 55 €/晚起，选旺季日期点进去可能变成 160 多 €。点进去以官网实时价为准，预订前请在官网确认。</p>
 <div class="cmptabs">
 <button data-cat="flight" class="on" data-zh="机票" data-es="Vuelos">机票</button>
@@ -142,6 +143,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div><label data-zh="启程日期（可不填）" data-es="Fecha de ida (opcional)">启程日期（可不填）</label><input id="cmpDate" type="date"></div>
 <div><label data-zh="回程日期（可不填，住宿为退房日）" data-es="Fecha de vuelta (opcional; salida en alojamiento)">回程日期（可不填，住宿为退房日）</label><input id="cmpDate2" type="date"></div>
 </div>
+<div class="quickdest" id="quickDest"><button type="button" data-dest="Barcelona" data-zh="巴塞罗那" data-es="Barcelona">巴塞罗那</button><button type="button" data-dest="Valencia" data-zh="瓦伦西亚" data-es="Valencia">瓦伦西亚</button><button type="button" data-dest="Sevilla" data-zh="塞维利亚" data-es="Sevilla">塞维利亚</button><button type="button" data-dest="Málaga" data-zh="马拉加" data-es="Málaga">马拉加</button><button type="button" data-dest="Alicante" data-zh="阿利坎特" data-es="Alicante">阿利坎特</button><button type="button" data-dest="Granada" data-zh="格拉纳达" data-es="Granada">格拉纳达</button><button type="button" data-dest="Bilbao" data-zh="毕尔巴鄂" data-es="Bilbao">毕尔巴鄂</button><button type="button" data-dest="Palma" data-zh="帕尔马" data-es="Palma">帕尔马</button><button type="button" data-dest="París" data-zh="巴黎" data-es="París">巴黎</button><button type="button" data-dest="Londres" data-zh="伦敦" data-es="Londres">伦敦</button><button type="button" data-dest="Roma" data-zh="罗马" data-es="Roma">罗马</button><button type="button" data-dest="Lisboa" data-zh="里斯本" data-es="Lisboa">里斯本</button></div>
 <button class="cmpgo" id="cmpGo" data-zh="🔍 开始比价" data-es="🔍 Comparar precios">🔍 开始比价</button>
 <div id="cmpOut"></div>
 </div></section>
@@ -612,8 +614,8 @@ const CMP=[{"category": "train", "title": "Madrid出发 Avlo低成本高铁", "t
 let cmpCat='flight';
 const ALIAS={'马德里':'madrid','巴塞罗那':'barcelona','瓦伦西亚':'valencia','塞维利亚':'sevilla','马拉加':'malaga','阿利坎特':'alicante','格拉纳达':'granada','毕尔巴鄂':'bilbao','帕尔马':'palma','里斯本':'lisboa','巴黎':'paris','伦敦':'londres','罗马':'roma'};
 const cnorm=s=>{s=(s||'').trim().toLowerCase(); if(ALIAS[s])s=ALIAS[s]; return s.normalize('NFD').replace(/[̀-ͯ]/g,'');};
-const brand=n=>/renfe/i.test(n)?'Renfe':/trip\.com/i.test(n)?'Trip.com':/iberia/i.test(n)?'Iberia':/booking/i.test(n)?'Booking.com':/agoda/i.test(n)?'Agoda':n;
-const OFFICIAL={train:[['Renfe','https://www.renfe.com'],['Trip.com','https://www.trip.com']],flight:[['Iberia','https://www.iberia.com'],['Trip.com','https://www.trip.com'],['Booking.com','https://www.booking.com']],stay:[['Booking.com','https://www.booking.com'],['Trip.com','https://www.trip.com'],['Agoda','https://www.agoda.com']]};
+const brand=n=>/renfe/i.test(n)?'Renfe':/trip\.com/i.test(n)?'Trip.com':/iberia/i.test(n)?'Iberia':/booking/i.test(n)?'Booking.com':/agoda/i.test(n)?'Agoda':/skyscanner/i.test(n)?'Skyscanner':/kayak/i.test(n)?'Kayak':/edreams/i.test(n)?'eDreams':/trainline/i.test(n)?'Trainline':/omio/i.test(n)?'Omio':/expedia/i.test(n)?'Expedia':/hotels\.com/i.test(n)?'Hotels.com':/airbnb/i.test(n)?'Airbnb':n;
+const OFFICIAL={train:[['Renfe','https://www.renfe.com'],['Trip.com','https://www.trip.com'],['Trainline','https://www.thetrainline.com/es'],['Omio','https://www.omio.es']],flight:[['Iberia','https://www.iberia.com'],['Trip.com','https://www.trip.com'],['Booking.com','https://www.booking.com'],['Skyscanner','https://www.skyscanner.es'],['Kayak','https://www.kayak.es'],['eDreams','https://www.edreams.es']],stay:[['Booking.com','https://www.booking.com'],['Trip.com','https://www.trip.com'],['Agoda','https://www.agoda.com'],['Expedia','https://www.expedia.es'],['Hotels.com','https://es.hotels.com'],['Airbnb','https://www.airbnb.es']]};
 const priceLbl=(d,zh)=>{let l=zh?(d.priceLabel||''):(d.priceLabelEs||d.priceLabel||'');
  if(d.category=='stay'){ if(zh&&!l.includes('每晚')){const x=l.replace('起价','').replace('住宿价','').trim(); l='每晚起'+(x?' · '+x:'');}
    if(!zh&&!/noche/i.test(l)){const x=l.replace('desde en ','').replace('desde','').replace('precio de alojamiento','').replace('alojamiento, ','').trim(); l='desde por noche'+(x?' · '+x:'');} }
@@ -644,6 +646,7 @@ const deepUrl=(d)=>{let u=d.sourceUrl||'#'; if(!date&&!date2)return u;
    const sep=u.includes('?')?'&':'?';
    if(b=='Booking.com')return u+sep+'checkin='+ci+'&checkout='+co+'&group_adults=2&no_rooms=1&group_children=0&selected_currency=EUR';
    if(b=='Agoda')return u+sep+'checkIn='+ci+'&checkOut='+co+'&rooms=1&adults=2';
+   if(b=='Expedia'||b=='Hotels.com'||b=='Airbnb')return u;
    return u+sep+'checkin='+ci+'&checkout='+co+'&adult=2&children=0&crn=1&locale=es-ES&curr=EUR';}
  return u;};
 // Only one official price on file for a route? Second slot = another official
@@ -652,13 +655,22 @@ const slug=s=>cnorm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 const capSlug=s=>slug(s).split('-').map(w=>w?w[0].toUpperCase()+w.slice(1):w).join('-');
 const IATA={madrid:'MAD',barcelona:'BCN',valencia:'VLC',sevilla:'SVQ',malaga:'AGP',alicante:'ALC',granada:'GRX',bilbao:'BIO',palma:'PMI',lisboa:'LIS',paris:'PAR',londres:'LON',roma:'ROM',toulouse:'TLS',berlin:'BER',amsterdam:'AMS',atenas:'ATH',estambul:'IST',istanbul:'IST',monterrey:'MTY',jacksonville:'JAX',karachi:'KHI',valladolid:'VLL'};
 const TRIPCITY={madrid:357,barcelona:40795,valencia:1351,sevilla:1350};
-const altOfficial=(cat,exclude)=>{
- const order={flight:['Booking.com','Iberia','Trip.com'],train:['Renfe','Trip.com'],stay:['Agoda','Booking.com','Trip.com']}[cat];
- const b=order.find(x=>x!==exclude)||order[0];
+const PLATFORMS={flight:['Booking.com','Iberia','Trip.com','Skyscanner','Kayak','eDreams'],train:['Renfe','Trip.com','Trainline','Omio'],stay:['Agoda','Booking.com','Trip.com','Expedia','Hotels.com','Airbnb']};
+const altOfficial=(cat,exclude,force)=>{
+ const order=PLATFORMS[cat];
+ const b=force||order.find(x=>x!==exclude)||order[0];
  const F=slug(from)||'madrid', T=slug(to)||'barcelona';
  let url;
  if(b=='Iberia')url='https://www.iberia.com/es/vuelos-baratos/'+capSlug(from||'Madrid')+'-'+capSlug(to||'Barcelona')+'/';
  else if(b=='Renfe')url='https://www.renfe.com/es/es'; // Renfe has no public route page; booking search is on its home page
+ else if(b=='Skyscanner')url=(IATA[F]&&IATA[T])?'https://www.skyscanner.es/transporte/vuelos/'+IATA[F].toLowerCase()+'/'+IATA[T].toLowerCase()+'/'+(date?date.slice(2).replace(/-/g,'')+'/':'')+(date2?date2.slice(2).replace(/-/g,'')+'/':''):'https://www.skyscanner.es';
+ else if(b=='Kayak')url=(IATA[F]&&IATA[T])?'https://www.kayak.es/flights/'+IATA[F]+'-'+IATA[T]+(date?'/'+date:'')+(date2?'/'+date2:''):'https://www.kayak.es';
+ else if(b=='eDreams')url='https://www.edreams.es/vuelos/'+F+'-'+T+'/';
+ else if(b=='Trainline')url='https://www.thetrainline.com/es/trenes/espana/'+F+'-a-'+T;
+ else if(b=='Omio')url='https://www.omio.es/trenes/'+F+'/'+T;
+ else if(b=='Expedia')url='https://www.expedia.es/Hotel-Search?destination='+encodeURIComponent(to||from||'Barcelona')+(date?'&startDate='+date:'')+(date2?'&endDate='+date2:'')+'&adults=2&rooms=1';
+ else if(b=='Hotels.com')url='https://es.hotels.com/Hotel-Search?destination='+encodeURIComponent(to||from||'Barcelona')+(date?'&startDate='+date:'')+(date2?'&endDate='+date2:'')+'&adults=2&rooms=1';
+ else if(b=='Airbnb')url='https://www.airbnb.es/s/'+encodeURIComponent(to||from||'Barcelona')+'/homes?adults=2'+(date?'&checkin='+date:'')+(date2?'&checkout='+date2:'');
  else if(b=='Agoda')url='https://www.agoda.com/es-es/search?textToSearch='+encodeURIComponent(to||from||'Barcelona')+(date?'&checkIn='+date:'')+(date2?'&checkOut='+date2:'')+'&rooms=1&adults=2';
  else if(b=='Booking.com'&&cat=='stay')url='https://www.booking.com/searchresults.es.html?ss='+encodeURIComponent(to||from||'Barcelona');
  else if(b=='Booking.com')url=(IATA[F]&&IATA[T])?'https://flights.booking.com/flights/'+IATA[F]+'.AIRPORT-'+IATA[T]+'.AIRPORT/':'https://www.booking.com/flights/index.es.html';
@@ -669,6 +681,8 @@ const altOfficial=(cat,exclude)=>{
    priceEur:null,priceLabel:'',priceLabelEs:'',tip:'',tipEs:'',dateHint:'',dateHintEs:'',
    sourceName:b,sourceUrl:url,_reco:true};
 };
+ const moreOptions=cats=>'<div class="moreopts"><h4>'+(lang=='zh'?'更多选择，点开直接查你的日期实时价：':'Más opciones, pulsa para ver precios en directo en tus fechas:')+'</h4><div class="opts">'
+   +cats.flatMap(c=>PLATFORMS[c].map(b=>{const a=altOfficial(c,null,b);return '<a href="'+escH(deepUrl(a))+'" target="_blank" rel="noopener">'+b+' ↗</a>';})).join('')+'</div></div>';
  const f=cnorm(from), t=cnorm(to);
  let items=CMP.filter(d=>d.category==cmpCat);
  items=items.filter(d=>{const hay=cnorm(d.place+' '+d.title+' '+(d.titleEs||''));
@@ -705,7 +719,7 @@ const altOfficial=(cat,exclude)=>{
        +'<h3>'+escH(alt.sourceName)+'</h3><div class="place">'+escH(alt.place)+'</div>'
        +'<div class="reco">'+(zh?'换个日期（明天或临近几天）可能更便宜，点下面去 '+alt.sourceName+' 官网查实时价。':'Cambiando de fecha (mañana o días cercanos) puede salir más barato; mira el precio en directo en '+alt.sourceName+'.')+'</div>'
        +'<div class="cardfoot"><a class="price noprice pricelink" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'官网查实时价':'Precio en la web oficial')+' ↗</a><a class="btn" href="'+escH(deepUrl(alt))+'" target="_blank" rel="noopener">'+(zh?'去看看':'Ver')+' ↗</a></div></article>';}
-   out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+priceNote+'<div class="cmpgrid cmpfeatured">'+lowC+midC+'</div>';
+   out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+priceNote+'<div class="cmpgrid cmpfeatured">'+lowC+midC+'</div>'+moreOptions([transCat,'stay']);
    return;}
  if(!items.length){
    const links=OFFICIAL[cmpCat].map(x=>'<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>').join(' · ');
@@ -743,7 +757,7 @@ const altOfficial=(cat,exclude)=>{
  const rest=items.filter(d=>!shown.has(d));
  out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+priceNote
    +(featured.length?'<div class="cmpgrid cmpfeatured">'+featured.join('')+'</div>':'')
-   +(rest.length?'<details class="cmprest"><summary>'+(zh?'其他官网结果（'+rest.length+'）':'Otros resultados oficiales ('+rest.length+')')+'</summary><div class="cmpgrid">'+rest.map(d=>cardHtml(d,'')).join('')+'</div></details>':'');
+   +moreOptions([cmpCat])+(rest.length?'<details class="cmprest"><summary>'+(zh?'其他官网结果（'+rest.length+'）':'Otros resultados oficiales ('+rest.length+')')+'</summary><div class="cmpgrid">'+rest.map(d=>cardHtml(d,'')).join('')+'</div></details>':'');
 }
 document.querySelectorAll('.cmptabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.cmptabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cmpCat=b.dataset.cat;runCmp();});
@@ -760,6 +774,7 @@ const _syncReturn=()=>{ if(!_d1.value){_d2.min=_today;return;}
 _d1.addEventListener('change',_syncReturn);
 _d1.addEventListener('input',_syncReturn);
 _d2.addEventListener('focus',_syncReturn);
+document.querySelectorAll('#quickDest button').forEach(b=>b.onclick=()=>{document.getElementById('cmpTo').value=b.dataset.dest;runCmp();});
 document.getElementById('cmpGo').onclick=runCmp;
 ['cmpFrom','cmpTo','cmpDate','cmpDate2'].forEach(id=>document.getElementById(id).addEventListener('keydown',e=>{if(e.key=='Enter')runCmp();}));
 const _apply=apply; apply=function(){_apply();runCmp();};
