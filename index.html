@@ -101,7 +101,7 @@ main .pricenote{margin:26px 0 0}
 .cmprest .cmpgrid{margin-top:10px}
 .cmpitem h3{margin:0 78px 4px 0;font-size:15px}.moreopts .cmpitem h3{margin-right:0}
 .cmpitem p{color:#41536E;font-size:14px;line-height:1.6;margin:8px 0 0;flex:1}
-.moreopts{margin-top:16px}.moreopts h4{margin:0 0 10px;font-size:15px;color:#1A2B49}.moreopts .opts{display:flex;flex-wrap:wrap;gap:8px}.moreopts a{border:1px solid #D6DEE8;background:#fff;color:#D32F2F;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;font-size:14px}.moreopts a:hover{border-color:#D32F2F;background:#FFF3F3}.quickdest{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.quickdest button{border:1px solid #D6DEE8;background:#fff;color:#1A2B49;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}.quickdest button:hover{border-color:#D32F2F;color:#D32F2F}
+.moreopts{margin-top:12px}.moreopts .minicard{padding:10px}.moreopts .minicard .place{font-size:13px;color:#5A6B84}.moreopts .minicard .cardfoot{padding-top:8px;margin-top:8px}.moreopts h4{margin:0 0 10px;font-size:15px;color:#1A2B49}.moreopts .opts{display:flex;flex-wrap:wrap;gap:8px}.moreopts a{border:1px solid #D6DEE8;background:#fff;color:#D32F2F;border-radius:999px;padding:8px 16px;font-weight:700;text-decoration:none;font-size:14px}.moreopts a:hover{border-color:#D32F2F;background:#FFF3F3}.quickdest{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;margin-top:10px;padding-bottom:4px;scrollbar-width:none}.quickdest button{flex:none}.quickdest button{border:1px solid #D6DEE8;background:#fff;color:#1A2B49;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}.quickdest button:hover{border-color:#D32F2F;color:#D32F2F}
 .cmpnone{color:#5A6B84;font-size:15px;line-height:1.7}
 .cmpnone a{font-weight:700}
 @media(max-width:640px){.cmpform{grid-template-columns:1fr}.cmpgrid{grid-template-columns:1fr}.moreopts .cmpgrid{grid-template-columns:1fr 1fr}.cmpcard-box{padding:20px 16px}}
@@ -687,9 +687,8 @@ const altOfficial=(cat,exclude,force)=>{
 };
  const moreOptions=cats=>'<div class="moreopts"><h4>'+(lang=='zh'?'更多选择，每家都有一个搜索入口，点开直接查你的日期实时价：':'Más opciones: cada web tiene su búsqueda, pulsa para ver precios en directo en tus fechas:')+'</h4><div class="cmpgrid">'
    +cats.flatMap(c=>PLATFORMS[c].map(b=>{const a=altOfficial(c,null,b),href=escH(deepUrl(a));
-     return '<article class="cmpitem"><h3>'+b+'</h3><div class="place">'+escH(a.place)+'</div>'
-       +'<div class="reco">'+(lang=='zh'?'点开去 '+b+' 查你选的日期实时价，价格以官网为准。':'Abre '+b+' para ver el precio en directo en tus fechas.')+'</div>'
-       +'<div class="cardfoot"><a class="price noprice pricelink" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'官网查实时价':'Precio en la web oficial')+' ↗</a><a class="btn" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'去看看':'Ver')+' ↗</a></div></article>';})).join('')+'</div></div>';
+     return '<article class="cmpitem minicard"><h3>'+b+'</h3><div class="place">'+escH(a.place)+'</div>'
+       +'<div class="cardfoot"><a class="pricelink" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'查实时价':'Precio en directo')+' ↗</a><a class="btn small" href="'+href+'" target="_blank" rel="noopener">'+(lang=='zh'?'去看看':'Ver')+' ↗</a></div></article>';})).join('')+'</div></div>';
  const f=cnorm(from), t=cnorm(to);
  let items=CMP.filter(d=>d.category==cmpCat);
  items=items.filter(d=>{const hay=cnorm(d.place+' '+d.title+' '+(d.titleEs||''));
