@@ -170,6 +170,55 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
  .ogrid{gap:10px} .ocard{border-radius:16px;padding:13px 12px;box-shadow:0 4px 16px rgba(90,60,20,.08)}
  .ticketad{left:10px;right:10px;width:calc(100% - 20px);max-width:calc(100vw - 20px);bottom:calc(10px + env(safe-area-inset-bottom));border-radius:999px;padding:6px 8px 6px 6px} .ticketad .ticketad-img{width:34px;height:34px;border-radius:50%} .ticketad-cta{padding:6px 10px}
 }
+/* Xiaobo (Bolt) style 2027-01-01: warm cream, white cards, capsule tabs */
+body{background:#FAF6EF}
+.topbar{background:rgba(255,252,247,.94);color:#1A2B49;box-shadow:0 1px 0 #EFE3D2,0 6px 20px rgba(90,60,20,.07);backdrop-filter:blur(8px)}
+.logo{color:#C62828} .logo small{color:#8A7A66;opacity:1}
+.topnav a{color:#41536E;background:#FFF;border:1px solid #EFE3D2;opacity:1}
+.topnav a:hover{background:#FFF3F3;color:#D32F2F}
+.topnav a.nav-ticket,.topnav a.nav-services{background:#D32F2F;color:#fff;border-color:#D32F2F;box-shadow:0 4px 12px rgba(211,47,47,.25)}
+.topnav a.nav-ticket{border:1.5px dashed #FFCDD2;outline:none} .topnav a.nav-services{border:1.5px solid #D32F2F;outline:none}
+.lang{background:#F3E9D8} .lang button{color:#41536E} .lang button.on{background:#D32F2F;color:#fff}
+.hero{max-width:1180px;margin:18px auto 0;border-radius:28px;padding:46px 20px 84px;box-shadow:0 12px 32px rgba(90,60,20,.16)}
+.hero h1{font-size:34px;letter-spacing:.02em} .hero p{font-size:15.5px;opacity:.95}
+.searchwrap{margin-top:-56px;max-width:1040px}
+.searchcard{border-radius:24px;padding:16px 20px 18px;box-shadow:0 10px 30px rgba(90,60,20,.13);border:1px solid #F3E9D8}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,auto));justify-content:start;gap:8px;overflow:visible;border-bottom:0;mask-image:none;-webkit-mask-image:none}
+.tabs a{min-height:42px;padding:9px 16px;font-size:14.5px;border:1px solid #E8DCC8;border-radius:999px;background:#FFFCF7;gap:0;justify-content:center}
+.tabs a .ph{display:none}
+.tabs a.on{background:#D32F2F;color:#fff;border-color:#D32F2F;box-shadow:0 4px 12px rgba(211,47,47,.25)}
+.tabs a.tab-ticket{border:1.5px dashed #D32F2F;background:#fff;outline:none}
+.tabs a.tab-services{border:1.5px solid #D32F2F;background:#fff}
+.dealsearch{margin-top:14px} .dealsearch input{border-radius:999px;padding:14px 20px;background:#FFFCF7;border-color:#E8DCC8}
+.cityrow{gap:7px;padding-top:12px} .cityrow .lbl{color:#8A7A66}
+.chip{min-height:36px;padding:7px 14px;font-size:13.5px;gap:0;background:#FFFCF7;border-color:#E8DCC8}
+.chip .ph{display:none} .chip.on{background:#D32F2F;border-color:#D32F2F}
+.compare,.official{padding-top:26px}
+.cmpcard-box{border-radius:24px;padding:24px;box-shadow:0 8px 26px rgba(90,60,20,.10);border:1px solid #F3E9D8}
+.cmptabs button{background:#FFFCF7;border-color:#E8DCC8;min-height:46px}
+.cmptabs button.on{background:#D32F2F;border-color:#D32F2F;box-shadow:0 4px 12px rgba(211,47,47,.22)}
+.cmpform{border-radius:20px;border-color:#E8DCC8;box-shadow:0 4px 16px rgba(90,60,20,.07)}
+.cmpform>div{border-right-color:#F0E6D4}
+.quickdest{flex-wrap:wrap;overflow:visible} .quickdest:after{display:none}
+.quickdest button{padding:7px 13px;font-size:13px;gap:0;background:#FFFCF7;border-color:#E8DCC8}
+.quickdest button .ph{display:none}
+.ocard{border-radius:18px;box-shadow:0 4px 16px rgba(90,60,20,.08);border:1px solid #F3E9D8}
+.card{border-radius:20px;padding:16px;box-shadow:0 5px 18px rgba(90,60,20,.09);border:1px solid #F3E9D8}
+.cardimg{width:calc(100% + 32px);height:100px;margin:-16px -16px 11px;border-radius:20px 20px 0 0}
+.grid{gap:14px}
+.cmpitem{border-radius:16px;border-color:#F0E6D4;background:#FFFCF7}
+.museumfree{border-radius:16px;border-color:#F3C6C0}
+.ticketad{border-radius:999px;padding:7px 9px 7px 7px;width:min(370px,calc(100vw - 24px));border-color:#F3E9D8;box-shadow:0 10px 28px rgba(90,60,20,.22)}
+.ticketad .ticketad-img{width:42px;height:42px;border-radius:50%}
+footer{background:#2B2118;color:#D8C9B4}
+@media(max-width:640px){
+ .hero{margin:10px 10px 0;border-radius:22px;padding:20px 14px 52px} .hero h1{font-size:22px} .hero p{font-size:12px}
+ .searchwrap{margin-top:-38px} .searchcard{border-radius:20px;padding:12px}
+ .tabs{display:flex;flex-wrap:wrap;gap:7px} .tabs a{min-height:40px;padding:8px 13px;font-size:13.5px}
+ .cmpcard-box{border-radius:20px;padding:18px 14px}
+ .card{padding:14px;border-radius:18px} .cardimg{width:calc(100% + 28px);height:84px;margin:-14px -14px 10px;border-radius:18px 18px 0 0}
+ .ticketad{left:10px;right:10px;width:calc(100% - 20px)} .ticketad .ticketad-img{width:34px;height:34px}
+}
 </style></head>
 <body>
 <div class="topbar"><div class="topbar-in">
