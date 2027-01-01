@@ -111,11 +111,13 @@ main .pricenote{margin:26px 0 0}
 .cmptabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
 .cmptabs button{min-height:48px;justify-content:center;border:1px solid #D6DEE8;background:#fff;color:#1A2B49;border-radius:999px;padding:10px 24px;cursor:pointer;font-size:16px;font-weight:600}
 .cmptabs button.on{background:#D32F2F;color:#fff;border-color:#D32F2F}
-.cmpform{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:14px}
-.cmpform label{display:block;color:#5A6B84;font-size:14px;margin-bottom:7px}
-.cmpform input{width:100%;border:1px solid #D6DEE8;border-radius:10px;padding:13px 14px;font-size:16px;color:#1A2B49;background:#fff}
-.cmpform input:focus{outline:2px solid rgba(211,47,47,.35);border-color:#D32F2F}
-.cmpgo{margin-top:18px;background:#FFC400;color:#1A2B49;border:0;border-radius:999px;padding:14px 34px;font-size:17px;font-weight:800;cursor:pointer}
+.cmpform{display:grid;grid-template-columns:1.15fr 1.15fr 1fr 1fr auto;gap:0;border:1.5px solid #D6DEE8;border-radius:16px;overflow:hidden;background:#fff}
+.cmpform>div{padding:9px 14px 11px;border-right:1px solid #E3E9F1;min-width:0}
+.cmpform>div:focus-within{background:#FFF8E1;box-shadow:inset 0 0 0 2px #FFC400}
+.cmpform label{display:block;color:#5A6B84;font-size:12px;font-weight:700;letter-spacing:.02em;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmpform input{width:100%;border:0;padding:2px 0;font-size:16px;font-weight:600;color:#1A2B49;background:transparent}
+.cmpform input:focus{outline:none}
+.cmpgo{margin:0;background:#FFC400;color:#1A2B49;border:0;border-radius:0;padding:0 30px;font-size:17px;font-weight:800;cursor:pointer;white-space:nowrap}
 .cmpgo:hover{background:#FFB300}
 .cmphead{color:#5A6B84;font-size:14px;margin:22px 0 12px}
 .cmpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.moreopts .cmpgrid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}
@@ -161,7 +163,7 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
  .official,.compare{padding-left:10px;padding-right:10px} .official{padding-top:22px} .compare{padding-top:22px}
  .cmpcard-box{border-radius:20px;padding:18px 14px;box-shadow:0 6px 22px rgba(90,60,20,.10)} .cmpcard-box h2{font-size:20px} .cmpdesc{font-size:13px;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
  .cmptabs{grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:14px} .cmptabs button{min-height:42px;padding:8px 6px;font-size:13.5px;white-space:nowrap}
- .cmpform{grid-template-columns:1fr 1fr;gap:10px} .quickdest{flex-wrap:wrap;overflow:visible} .quickdest:after{display:none} .quickdest button{padding:5px 11px 5px 5px;font-size:13px} .quickdest button .ph{width:28px;height:28px} .cmpform input{border-radius:12px;padding:12px} .cmpgo{width:100%;padding:15px;font-size:16px;margin-top:14px}
+ .cmpform{grid-template-columns:1fr 1fr;border-radius:16px} .cmpform>div{padding:9px 12px 11px;border-bottom:1px solid #E3E9F1} .cmpform>div:nth-child(2){border-right:0} .cmpform>div:nth-child(4){border-right:0} .quickdest{flex-wrap:wrap;overflow:visible} .quickdest:after{display:none} .quickdest button{padding:5px 11px 5px 5px;font-size:13px} .quickdest button .ph{width:28px;height:28px} .cmpform input{padding:2px 0;font-size:15px} .cmpgo{grid-column:1/-1;width:100%;padding:15px;font-size:16px;margin:0}
  main{padding:2px 10px 40px} main section{margin-top:24px} .official h2,main h2{font-size:20px;margin-bottom:11px}
  .grid{gap:12px} .card{padding:14px;border-radius:18px;box-shadow:0 4px 16px rgba(90,60,20,.09)} .cardimg{width:calc(100% + 28px);height:84px;margin:-14px -14px 10px;border-radius:18px 18px 0 0}
  .card h3{font-size:16px} .card p{font-size:13.5px;line-height:1.55} .place{font-size:13px} .price{font-size:21px}
@@ -198,9 +200,9 @@ footer{background:#1A2B49;color:#B9C6D8;text-align:center;font-size:13px;padding
 <div><label data-zh="去哪里" data-es="A dónde">A dónde</label><input id="cmpTo" value="Barcelona"></div>
 <div><label data-zh="启程日期（可不填）" data-es="Fecha de ida (opcional)">Fecha de ida (opcional)</label><input id="cmpDate" type="date"></div>
 <div><label data-zh="回程日期（可不填，住宿为退房日）" data-es="Fecha de vuelta (opcional; salida en alojamiento)">Fecha de vuelta (opcional; salida en alojamiento)</label><input id="cmpDate2" type="date"></div>
+<button class="cmpgo" id="cmpGo" data-zh="🔍 开始比价" data-es="🔍 Comparar precios">🔍 Comparar precios</button>
 </div>
 <div class="quickdest" id="quickDest"><button type="button" data-dest="Barcelona"><span class="ph im-barcelona"></span><span data-zh="巴塞罗那" data-es="Barcelona">Barcelona</span></button><button type="button" data-dest="Valencia"><span class="ph im-valencia"></span><span data-zh="瓦伦西亚" data-es="Valencia">Valencia</span></button><button type="button" data-dest="Sevilla"><span class="ph im-sevilla"></span><span data-zh="塞维利亚" data-es="Sevilla">Sevilla</span></button><button type="button" data-dest="Málaga"><span class="ph im-malaga"></span><span data-zh="马拉加" data-es="Málaga">Málaga</span></button><button type="button" data-dest="Alicante"><span class="ph im-alicante"></span><span data-zh="阿利坎特" data-es="Alicante">Alicante</span></button><button type="button" data-dest="Granada"><span class="ph im-granada"></span><span data-zh="格拉纳达" data-es="Granada">Granada</span></button><button type="button" data-dest="Bilbao"><span class="ph im-bilbao"></span><span data-zh="毕尔巴鄂" data-es="Bilbao">Bilbao</span></button><button type="button" data-dest="Palma"><span class="ph im-palma"></span><span data-zh="帕尔马" data-es="Palma">Palma</span></button><button type="button" data-dest="París"><span class="ph im-paris"></span><span data-zh="巴黎" data-es="París">París</span></button><button type="button" data-dest="Londres"><span class="ph im-londres"></span><span data-zh="伦敦" data-es="Londres">Londres</span></button><button type="button" data-dest="Roma"><span class="ph im-roma"></span><span data-zh="罗马" data-es="Roma">Roma</span></button><button type="button" data-dest="Lisboa"><span class="ph im-lisboa"></span><span data-zh="里斯本" data-es="Lisboa">Lisboa</span></button></div>
-<button class="cmpgo" id="cmpGo" data-zh="🔍 开始比价" data-es="🔍 Comparar precios">🔍 Comparar precios</button>
 <div id="cmpOut"></div>
 </div></section>
 <section class="official"><h2 data-zh="直接去这些网站搜" data-es="Busca directamente en estas webs">Busca directamente en estas webs</h2>
