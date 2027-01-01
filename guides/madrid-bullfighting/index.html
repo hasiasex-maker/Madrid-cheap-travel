@@ -121,8 +121,8 @@ main .pricenote{margin:26px 0 0}
 .cmphead{color:#5A6B84;font-size:14px;margin:22px 0 12px}
 .cmpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.moreopts .cmpgrid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}
 .cmpitem{border:1px solid #E8EDF3;border-radius:14px;padding:12px;position:relative;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(26,43,73,.06)}
-.cmpitem.cheapest{border:2px solid #2E9E5B;box-shadow:0 8px 22px rgba(46,158,91,.16)}
-.cmpitem .badge{background:#2E9E5B}
+.cmpitem.cheapest{border:2px solid #F5A623;box-shadow:0 8px 22px rgba(245,166,35,.22)}
+.cmpitem .badge{background:#F5A623}
 .cmpitem .midbadge{background:#FF6F00}
 .cmpitem.miditem{border:2px solid #FF6F00}
 .cmpfeatured{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
@@ -220,11 +220,147 @@ footer{background:#2B2118;color:#D8C9B4}
  .card{padding:14px;border-radius:18px} .cardimg{width:calc(100% + 28px);height:84px;margin:-14px -14px 10px;border-radius:18px 18px 0 0}
  .ticketad{left:10px;right:10px;width:calc(100% - 20px)} .ticketad .ticketad-img{width:34px;height:34px}
 }
-.guide{max-width:860px;margin:0 auto;padding:8px 16px 30px}.guide p{color:#41536E;line-height:1.8;font-size:15.5px}.guide table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px rgba(90,60,20,.08);margin:16px 0}.guide th,.guide td{padding:12px 14px;text-align:left;border-bottom:1px solid #F3E9D8;font-size:14.5px}.guide th{background:#FFF3F3;color:#C62828}.guide h2{margin-top:26px}.faq{background:#fff;border:1px solid #F3E9D8;border-radius:16px;padding:6px 18px;margin-top:14px}.faq h3{font-size:15.5px;margin:14px 0 4px}.faq p{margin:0 0 12px}.backhome{display:inline-block;margin:18px 14px 4px 0;font-weight:700;text-decoration:none}</style></head>
+/* Ashen Figma v4 2027-01-01: navy #0A2440 + orange #F5A623, no green.
+   Boss approved Figma YPei8vAFvhDvM07aWR1BGt; replaces orange-hero override. */
+body{background:#F5F8FB;color:#1A2B3C}
+a{color:#0A2440}
+.topbar{background:#0A2440;color:#fff;box-shadow:0 2px 14px rgba(10,36,64,.28);backdrop-filter:none}
+.topbar-in{max-width:1220px;padding:10px 16px}
+.logo{color:#fff;font-size:19px} .logo a{color:#fff!important}
+.logo small{color:#F5A623;opacity:1;font-weight:700}
+.topnav a{color:#EAF1F8;background:transparent;border:0;opacity:1;font-size:14.5px;padding:7px 10px}
+.topnav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.topnav a.nav-ticket{background:transparent;color:#fff;border:0;box-shadow:none;font-weight:700}
+.topnav a.nav-services{background:transparent;color:#EAF1F8;border:0;box-shadow:none;font-weight:600}
+.nav-compare{flex:none;background:#F5A623;color:#0A2440!important;font-weight:800;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:14.5px;box-shadow:0 4px 14px rgba(245,166,35,.35)}
+.nav-compare:hover{background:#FFB93E}
+.lang{background:rgba(255,255,255,.14)} .lang button{color:#EAF1F8}
+.lang button.on{background:#F5A623;color:#0A2440;font-weight:800}
+.hero{max-width:none;margin:0;border-radius:0;text-align:left;position:relative;overflow:hidden;
+ background:linear-gradient(100deg,rgba(10,36,64,.96) 30%,rgba(10,36,64,.78) 62%,rgba(18,50,89,.55)),url('../../hero.svg') center 38%/cover no-repeat #0A2440;
+ padding:58px max(20px,calc((100vw - 1180px)/2)) 104px;box-shadow:none}
+.hero:before{content:"";position:absolute;right:9%;top:34px;width:92px;height:92px;border-radius:50%;background:#F5A623;opacity:.95}
+.hero h1{color:#fff;text-shadow:none;font-size:42px;font-weight:800;letter-spacing:.01em;max-width:760px;position:relative;z-index:1}
+.hero p{color:#D7E3F0;text-shadow:none;font-size:17px;max-width:720px;position:relative;z-index:1}
+.hero .hero-kicker{color:#F5A623;font-weight:800;font-size:14px;margin-top:12px;letter-spacing:.03em}
+.thero{padding-top:44px;padding-bottom:64px} .thero:before{width:64px;height:64px;top:26px}
+.searchwrap{margin-top:-72px;max-width:1120px;position:relative;z-index:6}
+.searchcard{background:#fff;border-radius:20px;padding:18px 20px 18px;border:1px solid #E1E8F0;box-shadow:0 14px 36px rgba(10,36,64,.18)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:0;mask-image:none;-webkit-mask-image:none}
+.tabs a{min-height:42px;padding:9px 18px;font-size:14.5px;border:0;border-radius:999px;background:#EAF1F8;color:#0A2440;gap:0;justify-content:center}
+.tabs a .ph{display:none}
+.tabs a:hover{color:#0A2440;background:#DCE8F4}
+.tabs a.on{background:#F5A623;color:#0A2440;border:0;box-shadow:0 4px 12px rgba(245,166,35,.35);font-weight:800}
+.tabs a.tab-ticket,.tabs a.tab-services{background:#0A2440;color:#fff;border:0}
+.dealsearch input{background:#F5F8FB;border:1.5px solid #E1E8F0;border-radius:12px;padding:13px 16px}
+.dealsearch input:focus{outline:2px solid rgba(245,166,35,.45);border-color:#F5A623}
+.cityrow .lbl{color:#64788C}
+.chip{background:#fff;border:1px solid #E1E8F0;color:#1A2B3C;gap:0;padding:7px 14px}
+.chip .ph{display:none} .chip:hover{border-color:#F5A623;color:#0A2440}
+.chip.on{background:#0A2440;border-color:#0A2440;color:#fff}
+.seointro>div{background:#fff!important;border:1px solid #E1E8F0!important;border-radius:16px!important;box-shadow:0 2px 12px rgba(10,36,64,.07)!important}
+.seointro a{background:#0A2440!important;border-color:#0A2440!important;color:#fff!important}
+.compare,.official{max-width:1220px;padding-top:30px}
+.cmpcard-box{background:#fff;border-radius:20px;padding:26px 24px;border:1.5px solid #0A2440;box-shadow:0 10px 30px rgba(10,36,64,.12)}
+.official h2,main h2,.cmpcard-box h2{flex-direction:column;align-items:flex-start;gap:7px;color:#0A2440;font-size:26px;font-weight:800}
+.official h2:before,main h2:before{display:none}
+.official h2:after,main h2:after,.cmpcard-box h2:after{content:"";width:40px;height:5px;background:#F5A623;border-radius:3px}
+.cmpdesc{color:#64788C}
+.pricenote{background:#FFF6E5;border:1px solid #F5D9A8;color:#7A5510;border-radius:12px}
+.pricenote b{color:#7A5510}
+.cmptabs button{background:#EAF1F8;border:0;color:#0A2440;border-radius:999px;min-height:46px}
+.cmptabs button.on{background:#F5A623;color:#0A2440;border:0;font-weight:800;box-shadow:0 4px 12px rgba(245,166,35,.35)}
+.cmpform{border:1.5px solid #E1E8F0;border-radius:16px;background:#F5F8FB;box-shadow:none}
+.cmpform>div{background:#EAF1F8;border-right:6px solid #fff}
+.cmpform>div:focus-within{background:#FFF6E5;box-shadow:inset 0 0 0 2px #F5A623}
+.cmpform label{color:#64788C} .cmpform input{color:#0A2440}
+.cmpgo{background:#F5A623;color:#0A2440;border-radius:12px;margin:6px;padding:0 30px;font-weight:800}
+.cmpgo:hover{background:#FFB93E}
+.quickdest button{background:#fff;border:1px solid #E1E8F0;color:#1A2B3C;gap:0;padding:7px 14px}
+.quickdest button .ph{display:none} .quickdest button:hover{border-color:#F5A623;color:#0A2440}
+.quickdest:after{color:#F5A623}
+.cmpitem{background:#fff;border:1px solid #E1E8F0;border-radius:14px;box-shadow:0 2px 10px rgba(10,36,64,.07)}
+.cmpitem.cheapest{border:2px solid #F5A623;box-shadow:0 8px 22px rgba(245,166,35,.22)}
+.cmpitem .badge{background:#F5A623;color:#0A2440}
+.cmpitem.miditem{border:2px solid #123259} .cmpitem .midbadge{background:#123259;color:#fff}
+.cmpitem.recitem{border:2px solid #F5A623} .cmpitem .recobadge{background:#F5A623;color:#0A2440}
+.cmpitem .reco{background:#FFF6E5;border-color:#F5D9A8;color:#7A5510}
+.cmprest summary{color:#0A2440}
+.moreopts a{color:#0A2440;border-color:#E1E8F0} .moreopts a:hover{border-color:#F5A623;background:#FFF6E5}
+.ogrid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.ocard{background:#fff;border:1px solid #E1E8F0;border-radius:16px;box-shadow:0 2px 10px rgba(10,36,64,.07)}
+.ocard:hover{box-shadow:0 8px 22px rgba(10,36,64,.14)}
+.oicon{background:#EAF1F8;color:#0A2440}
+main{max-width:1220px}
+main section{margin-top:38px;scroll-margin-top:84px}
+.grid{gap:16px}
+.card{background:#fff;border:1px solid #E1E8F0;border-radius:14px;padding:16px;box-shadow:0 2px 12px rgba(10,36,64,.08)}
+.card:hover{box-shadow:0 8px 22px rgba(10,36,64,.14)}
+.card.cheapest{box-shadow:0 0 0 2px #F5A623,0 8px 22px rgba(245,166,35,.22)}
+.cardimg{width:calc(100% + 32px);height:110px;margin:-16px -16px 12px;border-radius:14px 14px 0 0}
+.card h3{color:#0A2440} .place{color:#64788C} .rating{color:#D98C0F}
+.badge{background:#F5A623;color:#0A2440}
+.price{color:#D98C0F;font-weight:800}
+a.pricelink{background:#FFF6E5;border:1px solid #F5D9A8;border-radius:10px;padding:6px 12px}
+a.pricelink:hover,a.pricelink:active{background:#F5A623;color:#0A2440}
+a.pricelink:hover small{color:#5A4630}
+.btn,.btn.small{background:#0A2440;color:#fff;border-radius:999px;box-shadow:none}
+.btn:hover{background:#123259}
+.museumfree{background:#FFF6E5;border:1px solid #F5D9A8;border-radius:14px;color:#64788C}
+.museumfree b{color:#0A2440} .museumfree a{color:#0A2440;font-weight:800}
+/* Tickets strip: 7 cards horizontal scroll, orange prices */
+#tickets .grid{display:flex;overflow-x:auto;gap:14px;padding:4px 2px 14px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+#tickets .card{flex:0 0 232px;scroll-snap-align:start}
+#tickets .card p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
+.ticketad{background:#fff;border:1px solid #E1E8F0;border-radius:16px;box-shadow:0 12px 32px rgba(10,36,64,.24)}
+.ticketad-main b{color:#0A2440} .ticketad-cta{background:#F5A623;color:#0A2440}
+.ticketad-close:hover{background:#FFF6E5;color:#0A2440}
+.tquick a{border-color:#E1E8F0!important;color:#0A2440!important;box-shadow:0 2px 8px rgba(10,36,64,.08)!important}
+.tquick a.tq-bus{background:#F5A623!important;border-color:#F5A623!important;color:#0A2440!important}
+.tfree{background:#FFF6E5!important;border:1px solid #F5D9A8!important;color:#7A5510!important}
+.tfree b{color:#7A5510!important}
+.toffer .price.noprice{color:#D98C0F!important}
+.backhome{color:#0A2440}
+.guide table{border:1px solid #E1E8F0} .guide th{background:#0A2440!important;color:#fff!important}
+.guide td{border-bottom-color:#E1E8F0!important} .faq{border-color:#E1E8F0!important}
+footer{background:#0A2440;color:#B9C9DC;text-align:left;max-width:none;padding:30px max(18px,calc((100vw - 1180px)/2))}
+footer:before{content:"tuviajesmadrid.com";display:block;color:#fff;font-weight:800;font-size:16px;margin-bottom:8px}
+footer a{color:#F5A623}
+.bottomnav{display:none}
+@media(max-width:900px){.topnav{display:none} .nav-compare{margin-left:auto} .lang{margin-left:0}}
+@media(max-width:640px){
+ body{background:#F5F8FB;padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .topbar-in{padding:9px 12px;gap:9px} .logo{font-size:16px} .logo small{display:block;font-size:10px}
+ .nav-compare{padding:8px 13px;font-size:13.5px} .lang button{padding:7px 9px;font-size:12.5px}
+ .hero{margin:0;border-radius:0;padding:30px 18px 78px} .hero:before{width:58px;height:58px;right:22px;top:24px}
+ .hero h1{font-size:27px;max-width:82%} .hero p{font-size:14px;max-width:88%}
+ .thero{padding:28px 18px 48px}
+ .searchwrap{margin-top:-56px;padding:0 12px} .searchcard{border-radius:18px;padding:14px 13px}
+ .tabs{gap:7px} .tabs a{min-height:40px;padding:8px 13px;font-size:13.5px}
+ .cmpcard-box{padding:20px 15px;border-radius:18px}
+ .official h2,main h2,.cmpcard-box h2{font-size:21px}
+ .cmpform{grid-template-columns:1fr 1fr} .cmpgo{grid-column:1/-1;margin:6px;padding:15px}
+ .grid{grid-template-columns:1fr 1fr;gap:11px}
+ .card{padding:11px;border-radius:14px} .cardimg{width:calc(100% + 22px);height:68px;margin:-11px -11px 9px;border-radius:14px 14px 0 0}
+ .card h3{font-size:14.5px} .card p{font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .place{font-size:12px} .src{font-size:11px;margin:8px 0} .price{font-size:18px}
+ .cardfoot{flex-direction:column;align-items:stretch;gap:7px;min-height:0}
+ a.pricelink{min-height:0;padding:5px 9px} .btn,.btn.small{min-height:40px;width:100%;padding:8px 10px;font-size:13px}
+ #tickets .grid{display:flex;gap:11px} #tickets .card{flex:0 0 72vw;max-width:290px}
+ #tickets .cardimg{height:104px}
+ .cmpfeatured{grid-template-columns:1fr}
+ .ticketad{display:none!important}
+ .bottomnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0A2440;box-shadow:0 -4px 18px rgba(10,36,64,.3);padding-bottom:env(safe-area-inset-bottom)}
+ .bottomnav a{color:#D7E3F0;text-decoration:none;text-align:center;font-size:12.5px;font-weight:700;padding:9px 4px 8px;line-height:1.35}
+ .bottomnav a span{display:block;font-size:19px;line-height:1.2}
+ .bottomnav a.bn-hot{color:#F5A623}
+ footer{padding-bottom:28px}
+}
+.guide{max-width:860px;margin:0 auto;padding:8px 16px 30px}.guide p{color:#41536E;line-height:1.8;font-size:15.5px}.guide table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(10,36,64,.08);margin:16px 0}.guide th,.guide td{padding:12px 14px;text-align:left;border-bottom:1px solid #E1E8F0;font-size:14.5px}.guide th{background:#0A2440;color:#fff}.guide h2{margin-top:26px}.faq{background:#fff;border:1px solid #E1E8F0;border-radius:16px;padding:6px 18px;margin-top:14px}.faq h3{font-size:15.5px;margin:14px 0 4px}.faq p{margin:0 0 12px}.backhome{display:inline-block;margin:18px 14px 4px 0;font-weight:700;text-decoration:none}</style></head>
 <body>
 <div class="topbar"><div class="topbar-in">
 <div class="logo"><a href="../../" style="color:#fff;text-decoration:none">马德里便宜游</a><small>西班牙省钱攻略 · 每日更新</small></div>
-<nav class="topnav"><a href="../../#food">美食</a><a href="../../#train">火车票</a><a href="../../#flight">机票</a><a href="../../#stay">住宿</a><a href="../../#bus">巴士</a><a href="../../tickets/">门票</a><a href="../../services/">旅行服务</a><a href="../../#play">便宜玩</a></nav>
+<nav class="topnav"><a href="../../#food">美食</a><a href="../../#train">火车票</a><a href="../../#flight">机票</a><a href="../../#stay">住宿</a><a href="../../#bus">巴士</a><a href="../../tickets/">门票</a><a href="../../services/">旅行服务</a><a href="../../#play">便宜玩</a></nav><a class="nav-compare" href="../../#compare">开始比价</a><a class="nav-compare" href="../../#compare">开始比价</a>
 <span class="lang"><button id="lz" class="on">中文</button><button id="le" class="">Español</button></span>
 </div></div>
 <header class="hero"><h1>🐂 马德里斗牛门票：参观与比赛怎么选</h1><p>马德里斗牛门票2027：拉斯文塔斯参观成人16€、学生13€、儿童5-12岁7€，含博物馆中文语音导览；斗牛季3月21日开始，圣伊西德罗5月7日-6月6日。</p></header>
@@ -236,7 +372,7 @@ footer{background:#2B2118;color:#D8C9B4}
 <div class="faq"><h3>马德里斗牛参观票多少钱？</h3><p>成人16€、学生13€、儿童5-12岁7€，含斗牛博物馆和中文语音导览。</p><h3>2027年斗牛什么时候开始？</h3><p>3月21日开始，圣伊西德罗节5月7日-6月6日，冬季没有比赛。</p><h3>斗牛选sombra还是sol？</h3><p>sombra阴面贵不晒，sol阳面便宜暴晒，夏季选sombra。</p><h3>斗牛票要提前多久买？</h3><p>参观当天可买，比赛日参观提前3小时关闭；比赛越早越好，圣伊西德罗会售罄。</p></div>
 <a class="backhome" href="../../tickets/#corrida">→ 门票页：斗牛比赛票</a> <a class="backhome" href="../../tickets/#ventas">→ 门票页：斗牛场观光16€</a> <a class="backhome" href="../../">回主页比价</a>
 </main>
-<footer>官网起价·点查实时价，预订前请在官网确认。<br>联系邮箱：<a href="mailto:hola@tuviajesmadrid.com">hola@tuviajesmadrid.com</a></footer>
+<footer>官网起价·点查实时价，预订前请在官网确认。<br>联系邮箱：<a href="mailto:hola@tuviajesmadrid.com">hola@tuviajesmadrid.com</a></footer><nav class="bottomnav"><a href="../../"><span>🏠</span>首页</a><a class="bn-hot" href="../../#compare"><span>🔍</span>比价</a><a class="bn-hot" href="../../tickets/"><span>🎟️</span>门票</a><a href="../../services/"><span>🧳</span>更多</a></nav>
 <script>
 document.getElementById('lz').onclick=()=>{location.href='./'};
 document.getElementById('le').onclick=()=>{location.href='../../es/guides/madrid-bullfighting/'};
