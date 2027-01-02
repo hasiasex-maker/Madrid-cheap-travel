@@ -670,7 +670,8 @@ const altOfficial=(cat,exclude,force)=>{
  const head=[(from&&to)?from+' → '+to:(to||from),date?(date+(date2?' → '+date2:'')):(zh?'未选日期':'sin fechas'),zh?'去官网看真实价':'precio real en la web oficial'].filter(Boolean).join(' · ');
  const note='<p class="pricenote">'+(zh?'点下面官网那排按钮，直接去官网搜你日期的真实价格；火车和 Iberia 官网不认日期链接，点进去请选同一日期。':'Pulsa una web de la fila de abajo y verás el precio real de tus fechas; trenes e Iberia no aceptan fechas en el enlace, elige las mismas fechas al entrar.')+'</p>';
  const out=document.getElementById('cmpOut');
- out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+note;
+ const opts=['Aviasales','Kiwi.com'].map(b=>'<a target="_blank" rel="noopener" style="flex:1;text-align:center;padding:10px;border:1.5px solid #0A2440;border-radius:12px;font-weight:700;color:#0A2440;text-decoration:none" href="'+altOfficial('flight',null,b).sourceUrl+'">'+b+' →</a>').join('');
+ out.innerHTML='<div style="display:flex;gap:8px;margin-top:10px">'+opts+'</div>';
  // Keep the official row below carrying the chosen route/dates.
  document.querySelectorAll('.ocard[data-plat]').forEach(a=>{const b=a.dataset.plat;
    const cat=b=='Renfe'?'train':(b=='Booking.com'||b=='Agoda')?'stay':'flight';
