@@ -69,7 +69,7 @@ a{color:#D32F2F}
 .official h2,main h2{margin:0 0 14px;font-size:23px;display:flex;align-items:center;gap:10px}
 .official h2:before,main h2:before{content:"";width:5px;height:22px;background:#D32F2F;border-radius:3px;flex:none}
 .ogrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ocard{background:#fff;border-radius:14px;padding:20px 18px;text-decoration:none;color:#1A2B49;display:flex;gap:14px;align-items:center;box-shadow:0 2px 10px rgba(26,43,73,.07);transition:transform .15s,box-shadow .15s}
+.ocard{min-width:0;overflow-wrap:anywhere;background:#fff;border-radius:14px;padding:20px 18px;text-decoration:none;color:#1A2B49;display:flex;gap:14px;align-items:center;box-shadow:0 2px 10px rgba(26,43,73,.07);transition:transform .15s,box-shadow .15s}
 .ocard:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(211,47,47,.18)}
 .oicon{width:48px;height:48px;flex:none;border-radius:50%;background:#FDECEA;color:#D32F2F;display:flex;align-items:center;justify-content:center;font-size:23px}
 .ocard b{font-size:18px;display:block}
@@ -98,7 +98,6 @@ a.pricelink:hover small{color:#FFE0DE}
 .btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:56px;align-self:stretch;white-space:nowrap;background:linear-gradient(135deg,#F4511E,#D32F2F);box-shadow:0 3px 10px rgba(244,81,30,.35);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px}
 .btn:hover{background:linear-gradient(135deg,#E64A19,#B71C1C)}
 .btn.small{padding:8px 12px;font-size:13px;border-radius:10px;min-height:44px}
-.searchbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px}.searchbtn{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1.5px solid #0A2440;border-radius:14px;background:#fff;color:#0A2440;text-decoration:none;min-height:56px;box-sizing:border-box}.searchbtn b{font-size:16px;line-height:1.3;overflow-wrap:anywhere}.searchbtn span{font-size:13px;color:#B97A0A;font-weight:700;line-height:1.35;overflow-wrap:anywhere}@media(max-width:640px){.searchbtns{grid-template-columns:1fr 1fr;gap:8px}.searchbtn{padding:12px}}
 .cmpitem .reco{background:#FFF8E1;border:1px solid #FFE082;color:#7A5A00;border-radius:8px;padding:7px 9px;font-size:13px;line-height:1.45;margin-top:7px}
 .cmpitem.recitem{border:2px solid #FFC400}
 .cmpitem .recobadge{background:#FFC400;color:#1A2B49}

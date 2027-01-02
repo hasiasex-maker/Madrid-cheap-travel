@@ -70,7 +70,7 @@ a{color:#D32F2F}
 .official h2,main h2{margin:0 0 14px;font-size:23px;display:flex;align-items:center;gap:10px}
 .official h2:before,main h2:before{content:"";width:5px;height:22px;background:#D32F2F;border-radius:3px;flex:none}
 .ogrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ocard{background:#fff;border-radius:14px;padding:20px 18px;text-decoration:none;color:#1A2B49;display:flex;gap:14px;align-items:center;box-shadow:0 2px 10px rgba(26,43,73,.07);transition:transform .15s,box-shadow .15s}
+.ocard{min-width:0;overflow-wrap:anywhere;background:#fff;border-radius:14px;padding:20px 18px;text-decoration:none;color:#1A2B49;display:flex;gap:14px;align-items:center;box-shadow:0 2px 10px rgba(26,43,73,.07);transition:transform .15s,box-shadow .15s}
 .ocard:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(211,47,47,.18)}
 .oicon{width:48px;height:48px;flex:none;border-radius:50%;background:#FDECEA;color:#D32F2F;display:flex;align-items:center;justify-content:center;font-size:23px}
 .ocard b{font-size:18px;display:block}
@@ -99,7 +99,6 @@ a.pricelink:hover small{color:#FFE0DE}
 .btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:56px;align-self:stretch;white-space:nowrap;background:linear-gradient(135deg,#F4511E,#D32F2F);box-shadow:0 3px 10px rgba(244,81,30,.35);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px}
 .btn:hover{background:linear-gradient(135deg,#E64A19,#B71C1C)}
 .btn.small{padding:8px 12px;font-size:13px;border-radius:10px;min-height:44px}
-.searchbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px}.searchbtn{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1.5px solid #0A2440;border-radius:14px;background:#fff;color:#0A2440;text-decoration:none;min-height:56px;box-sizing:border-box}.searchbtn b{font-size:16px;line-height:1.3;overflow-wrap:anywhere}.searchbtn span{font-size:13px;color:#B97A0A;font-weight:700;line-height:1.35;overflow-wrap:anywhere}@media(max-width:640px){.searchbtns{grid-template-columns:1fr 1fr;gap:8px}.searchbtn{padding:12px}}
 .cmpitem .reco{background:#FFF8E1;border:1px solid #FFE082;color:#7A5A00;border-radius:8px;padding:7px 9px;font-size:13px;line-height:1.45;margin-top:7px}
 .cmpitem.recitem{border:2px solid #FFC400}
 .cmpitem .recobadge{background:#FFC400;color:#1A2B49}
@@ -377,7 +376,7 @@ footer a{color:#F5A623}
 </div></div>
 <section class="compare" id="compare"><div class="cmpcard-box">
 <h2 data-zh="搜真实价：去官网看你日期的价格" data-es="Precio real: mira tu fecha en la web oficial">搜真实价：去官网看你日期的价格</h2>
-<p class="cmpdesc" data-zh="填出发地、目的地和日期，点下面任意一家，直接去官网搜你日期的真实价格。我们这里不显示起价冒充搜索结果。" data-es="Pon origen, destino y fechas y pulsa una web: verás el precio real de tus fechas en la web oficial. Aquí no mostramos precios «desde» como si fueran tu búsqueda.">填出发地、目的地和日期，点下面任意一家，直接去官网搜你日期的真实价格。我们这里不显示起价冒充搜索结果。</p>
+<p class="cmpdesc" data-zh="填出发地、目的地和日期，再点下面官网那排按钮，直接去官网搜你日期的真实价格。我们这里不显示起价冒充搜索结果。" data-es="Pon origen, destino y fechas y pulsa una web de la fila de abajo: verás el precio real de tus fechas en la web oficial. Aquí no mostramos precios «desde» como si fueran tu búsqueda.">填出发地、目的地和日期，再点下面官网那排按钮，直接去官网搜你日期的真实价格。我们这里不显示起价冒充搜索结果。</p>
 <p class="pricenote" data-zh="搜索结果为官网实时价；下方推荐卡片的价格为参考（2026-12-31 抓取），以官网为准。" data-es="La búsqueda muestra el precio en directo de la web oficial; los precios de las tarjetas de abajo son de referencia (recogidos el 2026-12-31).">搜索结果为官网实时价；下方推荐卡片的价格为参考（2026-12-31 抓取），以官网为准。</p>
 <div class="cmptabs">
 <button data-cat="flight" class="on"><span class="ph im-flight"></span><span data-zh="机票" data-es="Vuelos">机票</span></button>
@@ -395,6 +394,16 @@ footer a{color:#F5A623}
 </div>
 <div class="quickdest" id="quickDest"><button type="button" data-dest="Barcelona"><span class="ph im-barcelona"></span><span data-zh="巴塞罗那" data-es="Barcelona">巴塞罗那</span></button><button type="button" data-dest="Valencia"><span class="ph im-valencia"></span><span data-zh="瓦伦西亚" data-es="Valencia">瓦伦西亚</span></button><button type="button" data-dest="Sevilla"><span class="ph im-sevilla"></span><span data-zh="塞维利亚" data-es="Sevilla">塞维利亚</span></button><button type="button" data-dest="Málaga"><span class="ph im-malaga"></span><span data-zh="马拉加" data-es="Málaga">马拉加</span></button><button type="button" data-dest="Alicante"><span class="ph im-alicante"></span><span data-zh="阿利坎特" data-es="Alicante">阿利坎特</span></button><button type="button" data-dest="Granada"><span class="ph im-granada"></span><span data-zh="格拉纳达" data-es="Granada">格拉纳达</span></button><button type="button" data-dest="Bilbao"><span class="ph im-bilbao"></span><span data-zh="毕尔巴鄂" data-es="Bilbao">毕尔巴鄂</span></button><button type="button" data-dest="Palma"><span class="ph im-palma"></span><span data-zh="帕尔马" data-es="Palma">帕尔马</span></button><button type="button" data-dest="París"><span class="ph im-paris"></span><span data-zh="巴黎" data-es="París">巴黎</span></button><button type="button" data-dest="Londres"><span class="ph im-londres"></span><span data-zh="伦敦" data-es="Londres">伦敦</span></button><button type="button" data-dest="Roma"><span class="ph im-roma"></span><span data-zh="罗马" data-es="Roma">罗马</span></button><button type="button" data-dest="Lisboa"><span class="ph im-lisboa"></span><span data-zh="里斯本" data-es="Lisboa">里斯本</span></button></div>
 <div id="cmpOut"></div>
+</div></section>
+<section class="official"><h2 data-zh="直接去这些网站搜" data-es="Busca directamente en estas webs">直接去这些网站搜</h2>
+<div class="ogrid">
+<a class="ocard" data-plat="Aviasales" href="https://www.aviasales.com/?marker=630605" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-flight"></span></span><span><b>Aviasales</b><span data-zh="机票真实价搜索" data-es="Vuelos: precio real">机票真实价搜索</span></span></a>
+<a class="ocard" data-plat="Kiwi.com" href="https://www.kiwi.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-flight"></span></span><span><b>Kiwi.com</b><span data-zh="机票真实价搜索" data-es="Vuelos: precio real">机票真实价搜索</span></span></a>
+<a class="ocard" data-plat="Renfe" href="https://www.renfe.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-train"></span></span><span><b>Renfe</b><span data-zh="火车票官网，AVE / Avlo 高铁" data-es="Web oficial de trenes AVE / Avlo">火车票官网，AVE / Avlo 高铁</span></span></a>
+<a class="ocard" data-plat="Booking.com" href="https://www.booking.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-stay"></span></span><span><b>Booking.com</b><span data-zh="酒店、公寓、青旅" data-es="Hoteles, apartamentos y hostales">酒店、公寓、青旅</span></span></a>
+<a class="ocard" data-plat="Agoda" href="https://www.agoda.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-stay"></span></span><span><b>Agoda</b><span data-zh="酒店、公寓比价" data-es="Hoteles y apartamentos">酒店、公寓比价</span></span></a>
+<a class="ocard" data-plat="Trip.com" href="https://www.trip.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-flight"></span></span><span><b>Trip.com</b><span data-zh="机票、酒店、火车票" data-es="Vuelos, hoteles y trenes">机票、酒店、火车票</span></span></a>
+<a class="ocard" data-plat="Iberia" href="https://www.iberia.com" target="_blank" rel="noopener"><span class="oicon"><span class="ph im-flight"></span></span><span><b>Iberia</b><span data-zh="伊比利亚航空机票官网" data-es="Web oficial de vuelos de Iberia">伊比利亚航空机票官网</span></span></a>
 </div></section>
 <main><p class="pricenote" data-zh="推荐参考价（2026-12-31 抓取）· 点进去以官网实时价为准" data-es="Precios de referencia (recogidos el 2026-12-31) · el precio válido es el de la web oficial">推荐参考价（2026-12-31 抓取）· 点进去以官网实时价为准</p><section id="food"><h2 data-zh="美食" data-es="Comida">美食</h2><div class="grid"><article class="card cheapest" data-city="sevilla" data-search="sevilla 吧台平价 tapas tapas baratas en barra en sevilla sevilla, antonia diaz 19 站吧台点tapas，2欧元起，平价又地道。">
 <img class="cardimg" src="imgs/sevilla.svg" loading="lazy" decoding="async" alt="Sevilla 吧台平价 tapas Sevilla, Antonia Díaz 19">
@@ -764,14 +773,13 @@ const altOfficial=(cat,exclude,force)=>{
  // captured prices stay only on the recommendation cards below, labelled.
  const zh=lang=='zh';
  const head=[(from&&to)?from+' → '+to:(to||from),date?(date+(date2?' → '+date2:'')):(zh?'未选日期':'sin fechas'),zh?'去官网看真实价':'precio real en la web oficial'].filter(Boolean).join(' · ');
- const note='<p class="pricenote">'+(zh?'点任意一家，直接去官网搜你日期的真实价格；火车和 Iberia 官网不认日期链接，点进去请选同一日期。':'Pulsa una web y verás el precio real de tus fechas; trenes e Iberia no aceptan fechas en el enlace, elige las mismas fechas al entrar.')+'</p>';
- const entry=(cat,b)=>{const a=altOfficial(cat,null,b),href=escH(a.sourceUrl);
-   return '<a class="searchbtn" href="'+href+'" target="_blank" rel="noopener"><b>'+b+'</b><span>'+(zh?'去官网搜真实价':'Precio real en la web oficial')+' ↗</span></a>';};
- const group=(cat,titleZh,titleEs)=>'<h4>'+(zh?titleZh:titleEs)+'</h4><div class="searchbtns">'+PLATFORMS[cat].map(b=>entry(cat,b)).join('')+'</div>';
+ const note='<p class="pricenote">'+(zh?'点下面官网那排按钮，直接去官网搜你日期的真实价格；火车和 Iberia 官网不认日期链接，点进去请选同一日期。':'Pulsa una web de la fila de abajo y verás el precio real de tus fechas; trenes e Iberia no aceptan fechas en el enlace, elige las mismas fechas al entrar.')+'</p>';
  const out=document.getElementById('cmpOut');
- if(cmpCat=='flightstay')out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+note+group('flight','机票：去官网搜真实价','Vuelos: precio real en la web oficial')+group('stay','住宿：去官网搜真实价','Alojamiento: precio real en la web oficial');
- else if(cmpCat=='trainstay')out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+note+group('train','火车：去官网搜真实价','Trenes: precio real en la web oficial')+group('stay','住宿：去官网搜真实价','Alojamiento: precio real en la web oficial');
- else out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+note+'<div class="searchbtns">'+PLATFORMS[cmpCat].map(b=>entry(cmpCat,b)).join('')+'</div>';
+ out.innerHTML='<div class="cmphead">'+escH(head)+'</div>'+note;
+ // Keep the official row below carrying the chosen route/dates.
+ document.querySelectorAll('.ocard[data-plat]').forEach(a=>{const b=a.dataset.plat;
+   const cat=b=='Renfe'?'train':(b=='Booking.com'||b=='Agoda')?'stay':'flight';
+   a.href=altOfficial(cat,null,b).sourceUrl;});
 }
 document.querySelectorAll('.cmptabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.cmptabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cmpCat=b.dataset.cat;runCmp();});
