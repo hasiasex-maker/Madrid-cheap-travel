@@ -738,7 +738,7 @@ const PLATFORMS={flight:['Aviasales','Kiwi.com','Skyscanner','Trip.com'],train:[
 // F/T slugified. test_links.py exercises every entry with fixed inputs.
 const PLATFORM_URL={
  'Aviasales':c=>{const dd=d=>d.slice(8,10)+d.slice(5,7);return (IATA[c.F]&&IATA[c.T]&&c.date)?'https://www.aviasales.com/search/'+IATA[c.F]+dd(c.date)+IATA[c.T]+(c.date2?dd(c.date2):'')+'1?marker=630605':(IATA[c.F]&&IATA[c.T])?'https://www.aviasales.com/?params='+IATA[c.F]+IATA[c.T]+'1&marker=630605':'https://www.aviasales.com/?marker=630605';},
- 'Kiwi.com':c=>{const deep='https://www.kiwi.com/deep?from='+(IATA[c.F]||'MAD')+'&to='+(IATA[c.T]||'BCN')+(c.date?'&departure='+c.date:'')+(c.date2?'&return='+c.date2:'');return 'https://c111.travelpayouts.com/click?shmarker=630605&promo_id=3791&source_type=customlink&type=click&custom_url='+encodeURIComponent(deep);},
+ 'Kiwi.com':c=>{const deep='https://www.kiwi.com/deep?from='+(IATA[c.F]||'MAD')+'&to='+(IATA[c.T]||'BCN')+(c.date?'&departure='+c.date:'')+(c.date2?'&return='+c.date2:'');return deep;},
  'Iberia':c=>'https://www.iberia.com/es/vuelos-baratos/'+capSlug(c.from||'Madrid')+'-'+capSlug(c.to||'Barcelona')+'/',
  'Renfe':c=>'https://www.renfe.com/es/es', // no public route page; search is on its home page
  'Ryanair':c=>(IATA[c.F]&&IATA[c.T]&&c.date)?'https://www.ryanair.com/es/es/trip/flights/select?adults=1&originIata='+IATA[c.F]+'&destinationIata='+IATA[c.T]+'&dateOut='+c.date+(c.date2?'&dateIn='+c.date2:'&isReturn=false'):'https://www.ryanair.com/es/es',
