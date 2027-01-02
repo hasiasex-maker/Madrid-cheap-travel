@@ -628,7 +628,7 @@ const slug=s=>cnorm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 const capSlug=s=>slug(s).split('-').map(w=>w?w[0].toUpperCase()+w.slice(1):w).join('-');
 const IATA={madrid:'MAD',barcelona:'BCN',valencia:'VLC',sevilla:'SVQ',malaga:'AGP',alicante:'ALC',granada:'GRX',bilbao:'BIO',palma:'PMI',lisboa:'LIS',paris:'PAR',londres:'LON',roma:'ROM',toulouse:'TLS',berlin:'BER',amsterdam:'AMS',atenas:'ATH',estambul:'IST',istanbul:'IST',monterrey:'MTY',jacksonville:'JAX',karachi:'KHI',valladolid:'VLL'};
 const TRIPCITY={madrid:357,barcelona:40795,valencia:1351,sevilla:1350};
-const PLATFORMS={flight:['Aviasales','Kiwi.com','Skyscanner','Trip.com'],train:['Renfe','Trip.com','Trainline','Omio'],stay:['Booking.com','Trip.com','Agoda','Expedia']};
+const PLATFORMS={flight:['Aviasales','Kiwi.com'],flightstay:['Aviasales','Kiwi.com']};
 // Platform search URL templates, one entry per platform (DeepSeek review:
 // was a 40-line if/else chain). ctx carries cat/F/T/from/to/date/date2,
 // F/T slugified. test_links.py exercises every entry with fixed inputs.
